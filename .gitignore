@@ -7,3 +7,6 @@ node_modules/
 __pycache__/
 *.tgz
 .vercel
+data/gtu_papers.zip
+data/train_upload.jsonl
+data/model/
