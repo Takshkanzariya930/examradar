@@ -48,6 +48,14 @@ Rules: score is between 0 and ${marks} in steps of 0.5. Do not reward length or 
     });
     const g = JSON.parse(content) as Grade;
     g.score = Math.max(0, Math.min(marks, Math.round(g.score * 2) / 2));
+    // The verdict must match the marks: derive it from the score instead of trusting the model's label.
+    const ratio = g.score / marks;
+    g.verdict =
+      ratio >= 0.85 ? "Excellent"
+      : ratio >= 0.6 ? "Good"
+      : ratio >= 0.35 ? "Partial"
+      : g.score === 0 && g.verdict === "Off-topic" ? "Off-topic"
+      : "Weak";
     return Response.json(g);
   } catch (e) {
     console.error("grade failed", e);
