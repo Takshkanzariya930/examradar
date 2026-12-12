@@ -1,4 +1,4 @@
-import { getPapers, paperLabel, type Paper, type Question, type Subject } from "./data";
+import { paperLabel, sortPapers, type Paper, type Question, type Subject } from "./types";
 
 export interface TopicStat {
   topic: string;
@@ -27,8 +27,8 @@ export function labelFor(score: number): TopicStat["label"] {
   return "Rare";
 }
 
-export function topicStats(subject: Subject): TopicStat[] {
-  const papers = getPapers(subject.code);
+export function topicStats(subject: Subject, allPapers: Paper[]): TopicStat[] {
+  const papers = sortPapers(allPapers);
   const n = papers.length;
   const weights = papers.map((_, i) => DECAY ** (n - 1 - i)); // newest paper = 1
   const weightSum = weights.reduce((a, b) => a + b, 0);
@@ -71,8 +71,8 @@ export function topicStats(subject: Subject): TopicStat[] {
 }
 
 /** Marks asked from each unit in each paper (for the heatmap). */
-export function unitHeatmap(subject: Subject) {
-  const papers = getPapers(subject.code);
+export function unitHeatmap(subject: Subject, allPapers: Paper[]) {
+  const papers = sortPapers(allPapers);
   return {
     papers: papers.map(paperLabel),
     rows: subject.units.map((u) => ({
@@ -92,6 +92,8 @@ function jaccard(a: Set<string>, b: Set<string>) {
   return inter / (a.size + b.size - inter || 1);
 }
 
+export type HeatData = ReturnType<typeof unitHeatmap>;
+
 export interface RepeatGroup {
   text: string;
   topic: string;
@@ -100,9 +102,9 @@ export interface RepeatGroup {
 }
 
 /** Groups near-identical questions asked in different papers. */
-export function repeatedQuestions(subject: Subject, min = 3): RepeatGroup[] {
+export function repeatedQuestions(subject: Subject, allPapers: Paper[], min = 3): RepeatGroup[] {
   const items: { q: Question; paper: string; tok: Set<string> }[] = [];
-  getPapers(subject.code).forEach((p: Paper) =>
+  sortPapers(allPapers).forEach((p: Paper) =>
     p.questions.forEach((q) => items.push({ q, paper: paperLabel(p), tok: tokens(q.text) })),
   );
   const used = new Array(items.length).fill(false);

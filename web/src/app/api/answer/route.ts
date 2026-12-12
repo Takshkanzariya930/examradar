@@ -10,11 +10,11 @@ const LENGTH: Record<number, string> = {
 };
 
 export async function POST(req: Request) {
-  const { code, question, marks } = (await req.json()) as { code: string; question: string; marks: number };
-  const subject = getSubject(code);
+  const { code, name, question, marks } = (await req.json()) as { code: string; name?: string; question: string; marks: number };
+  const subject = getSubject(code) ?? (name ? { name, code: "" } : undefined);
   if (!subject || !question) return Response.json({ error: "Bad request" }, { status: 400 });
 
-  const system = `You are a GTU topper writing a model answer for "${subject.name}" (${subject.code}).
+  const system = `You are a GTU topper writing a model answer for "${subject.name}"${subject.code ? ` (${subject.code})` : ""}.
 Write what earns full marks in a GTU exam for a ${marks}-mark question: ${LENGTH[marks] ?? LENGTH[4]}.
 Use Markdown. If it is a programming question, give complete, compilable code with brief comments. If numerical, show every step.
 Be accurate; do not invent facts. End with one line starting "**Exam tip:**".`;

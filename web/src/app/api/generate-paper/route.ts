@@ -1,5 +1,6 @@
 import { chat } from "@/lib/adaption";
-import { getSubject } from "@/lib/data";
+import { getPapers, getSubject } from "@/lib/data";
+import type { Paper, Subject } from "@/lib/types";
 import { topicStats } from "@/lib/scoring";
 
 export const maxDuration = 120;
@@ -53,11 +54,16 @@ Q5: a(3) b(4) c(7), then OR a(3) b(4) c(7)
 OR items have is_or=true and the same q number. An OR item should test a different topic than the item it replaces.`;
 
 export async function POST(req: Request) {
-  const { code, mode = "likely" } = (await req.json()) as { code: string; mode?: "likely" | "coverage" };
-  const subject = getSubject(code);
-  if (!subject) return Response.json({ error: "Unknown subject" }, { status: 404 });
+  const { code, mode = "likely", custom } = (await req.json()) as {
+    code: string;
+    mode?: "likely" | "coverage";
+    custom?: { subject: Subject; papers: Paper[] }; // student-added subject, sent from the browser
+  };
+  const subject = custom?.subject ?? getSubject(code);
+  const papers = custom?.papers ?? getPapers(code);
+  if (!subject?.units?.length || !papers.length) return Response.json({ error: "Unknown subject" }, { status: 404 });
 
-  const stats = topicStats(subject);
+  const stats = topicStats(subject, papers);
   const pool =
     mode === "coverage"
       ? subject.units.flatMap((u) => stats.filter((s) => s.unitId === u.id).slice(0, 3))
@@ -70,7 +76,7 @@ export async function POST(req: Request) {
     })
     .join("\n");
 
-  const system = `You are an experienced Gujarat Technological University (GTU) paper setter for "${subject.name}" (${subject.code}).
+  const system = `You are an experienced Gujarat Technological University (GTU) paper setter for "${subject.name}"${subject.code ? ` (${subject.code})` : ""}.
 Write a NEW practice paper that predicts the coming exam. Rules:
 - Favour topics with higher likelihood; ${mode === "coverage" ? "cover every unit at least once" : "most marks should come from the top topics"}.
 - Write fresh questions in authentic GTU wording and difficulty. You may lightly rephrase a frequently repeated past question, but never copy many verbatim.

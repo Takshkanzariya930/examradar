@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getPapers, getSubjects, paperLabel } from "@/lib/data";
 import { topicStats } from "@/lib/scoring";
+import YourSubjects from "@/components/YourSubjects";
 
 export default function Home() {
   const subjects = getSubjects().map((s) => {
@@ -10,7 +11,7 @@ export default function Home() {
       papers: papers.length,
       questions: papers.reduce((n, p) => n + p.questions.length, 0),
       range: papers.length ? `${paperLabel(papers[0])} to ${paperLabel(papers[papers.length - 1])}` : "",
-      top: topicStats(s).slice(0, 3),
+      top: topicStats(s, papers).slice(0, 3),
     };
   });
   const totalPapers = subjects.reduce((n, s) => n + s.papers, 0);
@@ -71,6 +72,7 @@ export default function Home() {
               </ul>
             </Link>
           ))}
+          <YourSubjects />
         </div>
       </section>
 
@@ -80,7 +82,7 @@ export default function Home() {
             ["1. Read", "Past papers, including scanned PDFs, are turned into clean, structured questions."],
             ["2. Map", "Every question is tagged to a syllabus unit and topic by an AI model trained on GTU papers."],
             ["3. Predict", "Each topic gets a likelihood score from how often, how recently and for how many marks it is asked."],
-            ["4. Practise", "Generate a GTU-format 70-mark paper on the hot topics, with model answers sized to the marks."],
+            ["4. Practise & test", "Generate a GTU-format 70-mark paper on the hot topics, take it as a timed test, and get AI marking with feedback."],
           ].map(([h, p]) => (
             <div key={h}>
               <h3 className="font-semibold">{h}</h3>

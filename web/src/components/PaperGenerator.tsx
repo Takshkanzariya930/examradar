@@ -1,23 +1,72 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import type { GeneratedQuestion } from "@/app/api/generate-paper/route";
+import type { Grade } from "@/app/api/grade/route";
+import type { Paper, Subject } from "@/lib/types";
 
 type Mode = "likely" | "coverage";
-type AnswerState = { status: "loading" } | { status: "done"; text: string } | { status: "error"; text: string };
+type View = "study" | "test" | "results";
+type Async<T> = { status: "loading" } | { status: "done"; value: T } | { status: "error"; error: string };
+
+interface Attempt { at: number; score: number; outOf: number; minutes: number }
 
 const STEPS = ["Ranking topics by likelihood…", "Picking past questions as style examples…", "Writing questions in GTU format…", "Balancing marks across units…"];
+const VERDICT_STYLE: Record<Grade["verdict"], string> = {
+  Excellent: "bg-emerald-50 text-emerald-800 border-emerald-200",
+  Good: "bg-lime-50 text-lime-800 border-lime-200",
+  Partial: "bg-amber-50 text-amber-800 border-amber-200",
+  Weak: "bg-red-50 text-red-700 border-red-200",
+  "Off-topic": "bg-stone-100 text-stone-700 border-stone-200",
+};
 
-export default function PaperGenerator({ code, name, unitNames }: { code: string; name: string; unitNames: Record<string, string> }) {
+const slotKey = (q: GeneratedQuestion) => `${q.q}${q.part}`;
+const fmtTime = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+
+async function postJSON<T>(url: string, body: unknown): Promise<T> {
+  const res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error ?? "Something went wrong");
+  return data as T;
+}
+
+/** Runs async jobs with limited parallelism. */
+async function pool<T>(items: T[], limit: number, fn: (item: T) => Promise<void>) {
+  const queue = [...items];
+  await Promise.all(Array.from({ length: Math.min(limit, queue.length) }, async () => {
+    while (queue.length) await fn(queue.shift()!);
+  }));
+}
+
+export default function PaperGenerator({ code, name, unitNames, custom }: {
+  code: string;
+  name: string;
+  unitNames: Record<string, string>;
+  custom?: { subject: Subject; papers: Paper[] };
+}) {
   const [mode, setMode] = useState<Mode>("likely");
   const [loading, setLoading] = useState(false);
   const [step, setStep] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const [questions, setQuestions] = useState<GeneratedQuestion[] | null>(null);
-  const [answers, setAnswers] = useState<Record<number, AnswerState>>({});
+  const [answers, setAnswers] = useState<Record<number, Async<string>>>({});
   const [showWhy, setShowWhy] = useState(true);
+
+  // test mode
+  const [view, setView] = useState<View>("study");
+  const [responses, setResponses] = useState<Record<number, string>>({});
+  const [grades, setGrades] = useState<Record<number, Async<Grade>>>({});
+  const [startedAt, setStartedAt] = useState(0);
+  const [elapsed, setElapsed] = useState(0);
+  const [grading, setGrading] = useState(false);
+  const [history, setHistory] = useState<Attempt[]>([]);
+  const historyKey = `examradar:attempts:${code}`;
+
+  useEffect(() => {
+    try { setHistory(JSON.parse(localStorage.getItem(historyKey) ?? "[]")); } catch { /* ignore */ }
+  }, [historyKey]);
 
   useEffect(() => {
     if (!loading) return;
@@ -25,19 +74,17 @@ export default function PaperGenerator({ code, name, unitNames }: { code: string
     return () => clearInterval(t);
   }, [loading]);
 
+  useEffect(() => {
+    if (view !== "test") return;
+    const t = setInterval(() => setElapsed(Math.floor((Date.now() - startedAt) / 1000)), 1000);
+    return () => clearInterval(t);
+  }, [view, startedAt]);
+
   async function generate() {
-    setLoading(true);
-    setStep(0);
-    setError(null);
-    setAnswers({});
+    setLoading(true); setStep(0); setError(null);
+    setAnswers({}); setResponses({}); setGrades({}); setView("study");
     try {
-      const res = await fetch("/api/generate-paper", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ code, mode }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error ?? "Something went wrong");
+      const data = await postJSON<{ questions: GeneratedQuestion[] }>("/api/generate-paper", { code, mode, custom });
       setQuestions(data.questions);
     } catch (e) {
       setError(e instanceof Error ? e.message : "Something went wrong");
@@ -47,45 +94,73 @@ export default function PaperGenerator({ code, name, unitNames }: { code: string
   }
 
   async function toggleAnswer(i: number, q: GeneratedQuestion) {
-    if (answers[i]?.status === "done" || answers[i]?.status === "loading") {
-      setAnswers(({ [i]: _, ...rest }) => rest);
-      return;
-    }
+    if (answers[i]) { setAnswers(({ [i]: _, ...rest }) => rest); return; }
     setAnswers((a) => ({ ...a, [i]: { status: "loading" } }));
     try {
-      const res = await fetch("/api/answer", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ code, question: q.text, marks: q.marks }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error);
-      setAnswers((a) => ({ ...a, [i]: { status: "done", text: data.answer } }));
+      const { answer } = await postJSON<{ answer: string }>("/api/answer", { code, name, question: q.text, marks: q.marks });
+      setAnswers((a) => ({ ...a, [i]: { status: "done", value: answer } }));
     } catch (e) {
-      setAnswers((a) => ({ ...a, [i]: { status: "error", text: e instanceof Error ? e.message : "Failed" } }));
+      setAnswers((a) => ({ ...a, [i]: { status: "error", error: e instanceof Error ? e.message : "Failed" } }));
     }
   }
 
+  function startTest() {
+    setResponses({}); setGrades({}); setStartedAt(Date.now()); setElapsed(0); setView("test");
+    document.getElementById("paper")?.scrollIntoView({ behavior: "smooth" });
+  }
+
+  async function submitTest() {
+    if (!questions) return;
+    const answered = questions.map((q, i) => ({ q, i })).filter(({ i }) => responses[i]?.trim());
+    if (!answered.length) { setError("Write at least one answer before submitting."); return; }
+    setError(null); setGrading(true); setView("results");
+    setGrades(Object.fromEntries(answered.map(({ i }) => [i, { status: "loading" } as const])));
+    const done: Record<number, Grade> = {};
+    await pool(answered, 6, async ({ q, i }) => {
+      try {
+        const g = await postJSON<Grade>("/api/grade", { subject: name, question: q.text, marks: q.marks, answer: responses[i] });
+        done[i] = g;
+        setGrades((s) => ({ ...s, [i]: { status: "done", value: g } }));
+      } catch (e) {
+        setGrades((s) => ({ ...s, [i]: { status: "error", error: e instanceof Error ? e.message : "Failed" } }));
+      }
+    });
+    setGrading(false);
+    const r = summarise(questions, done);
+    const attempt = { at: Date.now(), score: r.score, outOf: r.outOf, minutes: Math.round(elapsed / 60) };
+    const next = [attempt, ...history].slice(0, 10);
+    setHistory(next);
+    localStorage.setItem(historyKey, JSON.stringify(next));
+  }
+
+  const result = useMemo(() => {
+    if (!questions || view !== "results") return null;
+    const done = Object.fromEntries(Object.entries(grades).flatMap(([i, g]) => (g.status === "done" ? [[i, g.value]] : [])));
+    return summarise(questions, done);
+  }, [questions, grades, view]);
+
   const total = questions?.filter((q) => !q.is_or).reduce((s, q) => s + q.marks, 0) ?? 0;
+  const answeredCount = Object.values(responses).filter((r) => r.trim()).length;
 
   return (
     <div>
       <div className="rounded-xl border border-line bg-card p-5 print:hidden">
-        <h2 className="text-lg font-semibold">Practice paper generator</h2>
-        <p className="text-sm text-muted mt-1">A fresh 70-mark paper in GTU format, built from the predicted topics. Every question has a model answer.</p>
+        <h2 className="text-lg font-semibold">Practice paper &amp; self-test</h2>
+        <p className="text-sm text-muted mt-1">
+          Generate a fresh 70-mark paper in GTU format from the predicted topics. Study it with model answers, or take it as a timed test and get AI marking.
+        </p>
         <div className="mt-4 flex flex-wrap items-center gap-3">
           <div className="inline-flex rounded-lg border border-line p-1 bg-paper">
             {([["likely", "Most likely topics"], ["coverage", "Cover every unit"]] as const).map(([m, l]) => (
-              <button key={m} onClick={() => setMode(m)} className={`text-sm rounded-md px-3 py-1.5 ${mode === m ? "bg-card shadow-sm font-medium" : "text-muted"}`}>
-                {l}
-              </button>
+              <button key={m} onClick={() => setMode(m)} className={`text-sm rounded-md px-3 py-1.5 ${mode === m ? "bg-card shadow-sm font-medium" : "text-muted"}`}>{l}</button>
             ))}
           </div>
-          <button onClick={generate} disabled={loading} className="rounded-lg bg-accent text-white px-5 py-2.5 font-medium hover:opacity-90 disabled:opacity-60">
+          <button onClick={generate} disabled={loading || grading} className="rounded-lg bg-accent text-white px-5 py-2.5 font-medium hover:opacity-90 disabled:opacity-60">
             {loading ? "Generating…" : questions ? "Generate another" : "Generate paper"}
           </button>
-          {questions && (
+          {questions && view === "study" && (
             <>
+              <button onClick={startTest} className="rounded-lg border-2 border-accent text-accent px-4 py-2 text-sm font-semibold hover:bg-accent-soft">✍️ Take this as a test</button>
               <button onClick={() => window.print()} className="rounded-lg border border-line px-4 py-2.5 text-sm hover:border-ink/30">Print / save PDF</button>
               <label className="text-sm text-muted flex items-center gap-2">
                 <input type="checkbox" checked={showWhy} onChange={(e) => setShowWhy(e.target.checked)} /> Show why each question was picked
@@ -96,19 +171,80 @@ export default function PaperGenerator({ code, name, unitNames }: { code: string
         {loading && (
           <div className="mt-4 flex items-center gap-3 text-sm text-muted" role="status">
             <span className="h-4 w-4 rounded-full border-2 border-accent border-t-transparent animate-spin" />
-            {STEPS[step]} <span className="text-xs">(about 20–40 s)</span>
+            {STEPS[step]} <span className="text-xs">(about 15–40 s)</span>
           </div>
         )}
         {error && <p className="mt-4 text-sm text-red-700">{error}</p>}
+        {history.length > 0 && !questions && (
+          <p className="mt-4 text-xs text-muted">
+            Your recent tests: {history.slice(0, 5).map((h) => `${h.score}/${h.outOf}`).join(" · ")}
+          </p>
+        )}
       </div>
 
+      {/* sticky test bar */}
+      {view === "test" && (
+        <div className="sticky top-14 z-10 mt-4 rounded-xl border border-accent/30 bg-accent-soft/90 backdrop-blur px-5 py-3 flex flex-wrap items-center justify-between gap-3 print:hidden">
+          <div className="text-sm">
+            <span className="font-semibold">Test in progress</span> · ⏱ <span className="tabular-nums">{fmtTime(elapsed)}</span> / 2:30:00 ·{" "}
+            {answeredCount} answered · For OR pairs, answer one (if you answer both, the better one counts)
+          </div>
+          <div className="flex gap-2">
+            <button onClick={() => setView("study")} className="rounded-lg border border-line bg-card px-3 py-2 text-sm">Cancel</button>
+            <button onClick={submitTest} className="rounded-lg bg-accent text-white px-4 py-2 text-sm font-semibold">Submit for marking</button>
+          </div>
+        </div>
+      )}
+
+      {/* results summary */}
+      {view === "results" && result && (
+        <div className="mt-6 rounded-xl border border-line bg-card p-6 print:hidden">
+          <div className="flex flex-wrap items-start justify-between gap-6">
+            <div>
+              <p className="text-sm text-muted">{grading ? "Marking your answers…" : "Your score"}</p>
+              <p className="text-5xl font-semibold tabular-nums mt-1">
+                {result.score}<span className="text-2xl text-muted">/{result.outOf}</span>
+              </p>
+              <p className="text-sm text-muted mt-1">
+                {result.outOf < 70 && `You attempted ${result.outOf} of 70 marks. `}
+                {result.outOf ? `${Math.round((100 * result.score) / result.outOf)}% on what you attempted` : ""} · time {fmtTime(elapsed)}
+              </p>
+              {grading && <p className="text-xs text-accent mt-2">{Object.values(grades).filter((g) => g.status !== "loading").length}/{Object.keys(grades).length} answers marked</p>}
+            </div>
+            <div className="flex-1 min-w-64 max-w-md">
+              <p className="text-sm font-medium mb-2">By unit</p>
+              <ul className="space-y-1.5">
+                {result.units.map((u) => (
+                  <li key={u.unitId} className="text-xs">
+                    <div className="flex justify-between"><span>{u.unitId} {unitNames[u.unitId] ?? ""}</span><span className="tabular-nums">{u.score}/{u.outOf}</span></div>
+                    <div className="h-1.5 rounded-full bg-line mt-0.5 overflow-hidden">
+                      <div className={`h-full rounded-full ${u.score / u.outOf >= 0.6 ? "bg-emerald-500" : u.score / u.outOf >= 0.4 ? "bg-amber-500" : "bg-red-500"}`} style={{ width: `${(100 * u.score) / (u.outOf || 1)}%` }} />
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+          {!grading && result.weak.length > 0 && (
+            <div className="mt-5 rounded-lg bg-red-50 border border-red-100 p-4">
+              <p className="text-sm font-medium text-red-800">Revise these topics first</p>
+              <p className="text-sm text-red-900 mt-1">{result.weak.join(" · ")}</p>
+            </div>
+          )}
+          <div className="mt-5 flex gap-2">
+            <button onClick={startTest} className="rounded-lg border border-line px-4 py-2 text-sm">Retake this paper</button>
+            <button onClick={() => setView("study")} className="rounded-lg border border-line px-4 py-2 text-sm">Back to study mode</button>
+          </div>
+        </div>
+      )}
+
       {questions && !loading && (
-        <article className="mt-6 rounded-xl border border-line bg-card p-6 sm:p-10 print:border-0 print:p-0">
+        <article id="paper" className="mt-6 rounded-xl border border-line bg-card p-6 sm:p-10 print:border-0 print:p-0 scroll-mt-32">
           <header className="text-center border-b border-line pb-4 mb-6">
             <p className="text-xs uppercase tracking-widest text-muted">ExamRadar practice paper · not an official GTU paper</p>
             <h3 className="text-xl font-semibold mt-1">{name}</h3>
             <p className="text-sm text-muted mt-1">
-              Subject code {code} · Total marks {total} · {mode === "likely" ? "Most likely topics" : "Full syllabus coverage"}
+              {code && !code.startsWith("custom-") && <>Subject code {code} · </>}Total marks {total} · {mode === "likely" ? "Most likely topics" : "Full syllabus coverage"}
             </p>
             <p className="text-xs text-muted mt-2">Attempt all questions. Make suitable assumptions wherever necessary. Figures to the right indicate full marks.</p>
           </header>
@@ -117,6 +253,7 @@ export default function PaperGenerator({ code, name, unitNames }: { code: string
               const first = i === 0 || questions[i - 1].q !== q.q;
               const orStart = q.is_or && (i === 0 || !questions[i - 1].is_or);
               const ans = answers[i];
+              const grade = grades[i];
               return (
                 <li key={i} className={first ? "pt-4" : ""}>
                   {orStart && <p className="text-center text-xs font-semibold tracking-widest text-muted py-2">OR</p>}
@@ -125,20 +262,55 @@ export default function PaperGenerator({ code, name, unitNames }: { code: string
                     <span className="w-6 shrink-0 text-sm text-muted pt-0.5">({q.part})</span>
                     <div className="flex-1 min-w-0">
                       <p>{q.text}</p>
-                      {showWhy && (
+                      {showWhy && view === "study" && (
                         <p className="text-xs text-muted mt-1 print:hidden">
                           <span className="text-accent font-medium">{q.unit_id}</span> {unitNames[q.unit_id] ?? ""} · {q.topic} · {q.why}
                         </p>
                       )}
-                      <button onClick={() => toggleAnswer(i, q)} className="mt-1.5 mb-2 text-xs text-accent hover:underline print:hidden">
-                        {ans?.status === "loading" ? "Writing model answer…" : ans?.status === "done" ? "Hide answer" : "Show model answer"}
-                      </button>
-                      {ans?.status === "done" && (
-                        <div className="prose-answer rounded-lg bg-accent-soft/50 border border-accent/15 p-4 mb-3">
-                          <ReactMarkdown remarkPlugins={[remarkGfm]}>{ans.text}</ReactMarkdown>
+
+                      {view === "test" && (
+                        <textarea
+                          value={responses[i] ?? ""}
+                          onChange={(e) => setResponses((r) => ({ ...r, [i]: e.target.value }))}
+                          placeholder={`Write your answer (${q.marks} marks)…`}
+                          rows={q.marks >= 7 ? 8 : q.marks >= 4 ? 5 : 3}
+                          className="mt-2 mb-3 w-full rounded-lg border border-line bg-paper p-3 text-sm focus:outline-none focus:border-accent"
+                        />
+                      )}
+
+                      {view === "results" && responses[i]?.trim() && (
+                        <div className="mt-2 mb-2 rounded-lg border border-line p-3 text-sm">
+                          <p className="text-xs font-medium text-muted mb-1">Your answer</p>
+                          <p className="whitespace-pre-wrap text-ink/80">{responses[i]}</p>
+                          {grade?.status === "loading" && <p className="text-xs text-accent mt-2">Marking…</p>}
+                          {grade?.status === "error" && <p className="text-xs text-red-700 mt-2">{grade.error}</p>}
+                          {grade?.status === "done" && (
+                            <div className="mt-3 border-t border-line pt-3">
+                              <div className="flex items-center gap-2">
+                                <span className="font-semibold tabular-nums">{grade.value.score}/{q.marks}</span>
+                                <span className={`text-[11px] border rounded-full px-2 py-0.5 ${VERDICT_STYLE[grade.value.verdict]}`}>{grade.value.verdict}</span>
+                              </div>
+                              <ul className="mt-2 space-y-0.5 text-xs">
+                                {grade.value.covered.map((c) => <li key={c} className="text-emerald-800">✓ {c}</li>)}
+                                {grade.value.missing.map((m) => <li key={m} className="text-red-700">✗ {m}</li>)}
+                              </ul>
+                              <p className="text-xs text-muted mt-2"><span className="font-medium text-ink">Tip:</span> {grade.value.tip}</p>
+                            </div>
+                          )}
                         </div>
                       )}
-                      {ans?.status === "error" && <p className="text-xs text-red-700 mb-2">{ans.text}</p>}
+
+                      {view !== "test" && (
+                        <button onClick={() => toggleAnswer(i, q)} className="mt-1.5 mb-2 text-xs text-accent hover:underline print:hidden">
+                          {ans?.status === "loading" ? "Writing model answer…" : ans ? "Hide model answer" : "Show model answer"}
+                        </button>
+                      )}
+                      {ans?.status === "done" && view !== "test" && (
+                        <div className="prose-answer rounded-lg bg-accent-soft/50 border border-accent/15 p-4 mb-3">
+                          <ReactMarkdown remarkPlugins={[remarkGfm]}>{ans.value}</ReactMarkdown>
+                        </div>
+                      )}
+                      {ans?.status === "error" && <p className="text-xs text-red-700 mb-2">{ans.error}</p>}
                     </div>
                     <span className="w-8 shrink-0 text-right text-sm tabular-nums pt-0.5">{q.marks}</span>
                   </div>
@@ -146,8 +318,37 @@ export default function PaperGenerator({ code, name, unitNames }: { code: string
               );
             })}
           </ol>
+          {view === "test" && (
+            <div className="mt-8 flex justify-end">
+              <button onClick={submitTest} className="rounded-lg bg-accent text-white px-6 py-3 font-semibold">Submit for marking</button>
+            </div>
+          )}
         </article>
       )}
     </div>
   );
+}
+
+/** Total score where each (question, part) slot counts once: for OR pairs the better attempt counts. */
+function summarise(questions: GeneratedQuestion[], grades: Record<number, Grade>) {
+  const best = new Map<string, { score: number; marks: number; unit: string; topic: string }>();
+  questions.forEach((q, i) => {
+    const g = grades[i];
+    if (!g) return;
+    const prev = best.get(slotKey(q));
+    if (!prev || g.score > prev.score) best.set(slotKey(q), { score: g.score, marks: q.marks, unit: q.unit_id, topic: q.topic });
+  });
+  const slots = [...best.values()];
+  const units = new Map<string, { score: number; outOf: number }>();
+  for (const s of slots) {
+    const u = units.get(s.unit) ?? { score: 0, outOf: 0 };
+    u.score += s.score; u.outOf += s.marks;
+    units.set(s.unit, u);
+  }
+  return {
+    score: slots.reduce((a, s) => a + s.score, 0),
+    outOf: slots.reduce((a, s) => a + s.marks, 0),
+    units: [...units.entries()].map(([unitId, v]) => ({ unitId, ...v })).sort((a, b) => a.unitId.localeCompare(b.unitId)),
+    weak: [...new Set(slots.filter((s) => s.score / s.marks < 0.5).map((s) => s.topic))],
+  };
 }

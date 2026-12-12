@@ -26,6 +26,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </Link>
             <nav className="text-sm text-muted flex gap-5">
               <Link href="/#subjects" className="hover:text-ink">Subjects</Link>
+              <Link href="/my" className="hover:text-ink">My subjects</Link>
+              <Link href="/add" className="hover:text-ink">+ Add subject</Link>
               <Link href="/how-it-works" className="hover:text-ink">How it works</Link>
             </nav>
           </div>
