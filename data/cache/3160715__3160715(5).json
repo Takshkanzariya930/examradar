@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2023,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain different kinds of system software.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "System vs application software",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Difference between Procedure oriented language and Problem oriented language.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Fundamentals of language specification",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the various stages of the life cycle of a source program with a neat diagram.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Language processors & processing activities",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Eliminate left recursion E→E+T|T",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "numerical"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Describe following data structures: OPTAB, SYMTAB, LITTAB and POOLTAB.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Compare Top Down and Bottom Up Parsing. Find out First and Follow and construct LL (1) parser table for following Grammar: E→TE' E'→+TE'|ε T→FT' T'→*FT'|ε F→(E)|id",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "FIRST & FOLLOW",
+   "type": "numerical"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Consider following assembly language program: Show (i) Contents of Symbol Table (ii) Intermediate codes using Variant-I representation. START 101 / READ N / MOVER BREG, ONE / MOVEM BREG, TERM / AGAIN MULT BREG, TERM / MOVER CREG, TERM / ADD CREG, ONE / MOVEM CREG, TERM / COMP CREG, N / BC LE, AGAIN / MOVEM BREG, AGAIN / PRINT RESULT / STOP / N DS 1 / RESULT DS 1 / ONE DC '1' / TERM DS 1 / END. Instruction opcode: STOP – 00, ADD – 01, MULT – 03, MOVER – 04, MOVEM –05, COMP – 06, BC – 07, READ – 09, PRINT – 10, LE – 02. Assembler directives: START – 01, END – 02. Declaration statements: DC – 01, DS – 02. Register code: BREG – 02, CREG – 03",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Intermediate code variants",
+   "type": "numerical"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Draw a flowchart of maintaining Table of Incomplete Instruction (TII) in assembler.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "Single-pass assembler & forward references",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain REPT and IRP statement with proper example.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain advanced assembler directives with suitable example.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Elements of assembly language",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain memory allocation in block structured language.",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Memory allocation & binding",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "What is the difference between Keyword parameters and positional parameters?",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain lexical and semantic expansion of macro with example.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Write regular expressions of a given language. The language consists no. of zero should be multiple of 3",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Regular expressions to DFA",
+   "type": "numerical"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain in brief design of an absolute Loader.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain Self relocating program and overlay structure program.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Dynamic linking & overlays",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "Write a regular expression for a language containing both 11 and 00 as substring",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Regular expressions to DFA",
+   "type": "numerical"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Write and explain the algorithm for macro expansion.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Macro processor design & data structures",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "What is program relocation? How relocation is performed by linker? Explain with example.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain types of grammar.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Lexical analysis & finite automata",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the front end of toy compiler with suitable example.",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "Phases of compiler",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "What is interpreter? Explain pure & impure interpreters.",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Interpreters vs compilers",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain Boostrap loader.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Given following expression: x = -a * b + -a * b (1) Write three address codes for the expression. (2) Give triple implementation for the three-address code of the expression.",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "Intermediate code: three-address code, quadruples, triples",
+   "type": "numerical"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "What is interpreter? Explain benefits of interpreter. Compare interpreter and compiler.",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Interpreters vs compilers",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160715(5).pdf"
+}

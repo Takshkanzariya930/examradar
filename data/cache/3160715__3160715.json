@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2026,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain semantic gap, specification gap and execution gap.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "System vs application software",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the role of Symbol Table and Literal Table in the assembly process.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Define System Software. Explain the Life Cycle of a Source Program with a neat diagram.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Language processors & processing activities",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Compare and contrast Top-Down and Bottom-Up Parsing techniques.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "What is a Macro? Explain the macro expansion process with an example.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain various Assembler directives with suitable example.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Elements of assembly language",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Describe following data structures: OPTAB, SYMTAB, LITTAB and POOLTAB.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "What is ambiguity in grammar? Eliminate left recursion from the following grammar: A → Aa | b",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "List the types of errors encountered during program execution.",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Debuggers & debugging procedures",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the flowchart of a Single-Pass Assembler. What are its advantages and limitations compared to a Two-Pass Assembler?",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Single-pass assembler & forward references",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Define: Parse tree, Syntax tree, DAG",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Intermediate code: three-address code, quadruples, triples",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Describe the functions of a Linker. Explain the concept of Dynamic Linking with its benefits.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Dynamic linking & overlays",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "What is code optimization? Discuss any five techniques for code optimization used in compilers.",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Code optimization techniques",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "What is a self-relocating program? How does it work?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain basic structure of a LEX program.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Language processor development tools (LEX, YACC)",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the phases of compilation, from source code to target code, with diagram.",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Phases of compiler",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "Compare and contrast Static and Dynamic Linking.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Dynamic linking & overlays",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Write a short note on the Java Virtual Machine (JVM).",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Java language environment & JVM",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Given a grammar, E →TA, A → +TA | ε, T →VB, B →*VB | ε, V →id | (E). Develop an LL (1) parser table and parse following string using the parsing table. id * ( id + id)",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain linking of overlay structured program.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Dynamic linking & overlays",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain use of AIF and AGO with example.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "What is interpreter? Explain pure & impure interpreters.",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Interpreters vs compilers",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain Boostrap loader.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Difference between Procedure oriented language and Problem oriented language.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Fundamentals of language specification",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "What is program relocation? How relocation is performed by linker? Explain with example.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160715.pdf"
+}

@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2022,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "What do you mean by MVC architecture? Explain its role in modern applications with its advantages.",
+   "marks": 3,
+   "unit_id": "U7",
+   "topic": "Spring MVC",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "What is Servlet? Explain the life cycle methods of it.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Servlet lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the use of PreparedStatement with appropriate example.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "PreparedStatement",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Compare Socket with ServerSocket.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "TCP sockets (Socket, ServerSocket)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Compare the types of JDBC drivers?",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "JDBC architecture & driver types",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain JSP inbuilt objects with their use in application.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Directives, scripting elements & implicit objects",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Write a java program where client sends a string as a message and sever counts the characters in the received message from client. Server sends this value back to the client. Server should be able to serve multiple clients simultaneously.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Multi-client servers",
+   "type": "program"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "What is a session? List out various session management techniques.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Session management & cookies",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the purpose of RequestDispatcher using the methods forward () and include ().",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "RequestDispatcher & redirect",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "What are cookies? Demonstrate the use of cookies in servlet.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Session management & cookies",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Which action tags are used to access the JavaBeans from a JSP page?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "JavaBeans in JSP",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "What is Expression Language EL in JSP explain with suitable example program?",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Expression Language (EL)",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "What is session? Demonstrate the use of Session in JSP.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Directives, scripting elements & implicit objects",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "What is JSF? List and explain its features.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "JSF architecture & lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "What is JSTL? Explain the core tags of the SQL tag library.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "JSTL core & SQL tags",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Discuss various stages of JSP life cycle.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "JSP lifecycle & architecture",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "What is a custom tag? Explain the life cycle of tag handler.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Custom tags",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "What is filter? Explain the configuration of filter using deployment descriptor.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Filters & FilterConfig",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Discuss JSF life cycle phases.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "JSF architecture & lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "What is hibernate? What are the benefits of using it?",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Hibernate architecture & advantages over JDBC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "What is HQL? How does it different from SQL? List its advantages.",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "HQL",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the Spring Web MVC framework controllers",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Spring MVC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "What are the different bean scopes in spring?",
+   "marks": 3,
+   "unit_id": "U7",
+   "topic": "Bean scopes & lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "What is Spring Bean? How can you create bean in Spring boot?",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Dependency injection & IoC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "What is OR mapping? Explain the components of hibernate.cfg.xml file.",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Configuration & mapping (O/R mapping)",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160707(8).pdf"
+}

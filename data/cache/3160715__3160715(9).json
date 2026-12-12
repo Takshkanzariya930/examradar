@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2026,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Define system software. List and briefly describe its levels.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "System vs application software",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the language processing activities in a language processor.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Language processors & processing activities",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe the data structures used for language processing, including search and allocation data structures",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Language processors & processing activities",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "List the types of assemblers.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "Elements of assembly language",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the assembler design criteria.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Assembler design: pass structure",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the design of a two-pass assembler with a suitable diagram.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Describe the algorithm of a single-pass assembler.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Single-pass assembler & forward references",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Define a macro and explain macro definition and call.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain macro expansion with an example.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe nested macro calls with a suitable example and discuss the design issues of macro processors.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "What are advanced macro facilities?",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain the basic tasks and functions of a macro processor.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Macro processor design & data structures",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Compare two-pass macro processors and one-pass macro processors.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Macro processor design & data structures",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Differentiate between linkers and loaders.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the concept of relocation in linking.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe various loading schemes, including sequential and direct loaders.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "What is dynamic linking?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Dynamic linking & overlays",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain self-relocating programs.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Compare absolute loaders and relocating loaders with examples.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "What is parsing? List and briefly describe its types.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain top-down parsing with an example.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe the language processor development tools LEX and YACC, including their usage in building system programs.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Language processor development tools (LEX, YACC)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain code optimization in compilers.",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Code optimization techniques",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Describe binding and binding times in compilers.",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "Memory allocation & binding",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain the benefits of interpretation and describe debugging procedures, including the classification of debuggers.",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Debuggers & debugging procedures",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160715(9).pdf"
+}

@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #faf8f4;
+  --card: #ffffff;
+  --ink: #1b1a17;
+  --muted: #6b675e;
+  --line: #e7e2d8;
+  --accent: #3b3fb6;
+  --accent-soft: #ecebfb;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* model answers */
+.prose-answer { font-size: 0.925rem; line-height: 1.65; }
+.prose-answer h1, .prose-answer h2, .prose-answer h3 { font-weight: 600; margin: 1rem 0 0.4rem; }
+.prose-answer p { margin: 0.5rem 0; }
+.prose-answer ul { list-style: disc; padding-left: 1.25rem; margin: 0.5rem 0; }
+.prose-answer ol { list-style: decimal; padding-left: 1.25rem; margin: 0.5rem 0; }
+.prose-answer code { font-family: var(--font-geist-mono); font-size: 0.85em; background: #f3f0ea; padding: 0.1rem 0.3rem; border-radius: 4px; }
+.prose-answer pre { background: #1f1e1b; color: #f2efe8; padding: 0.9rem; border-radius: 8px; overflow-x: auto; margin: 0.6rem 0; }
+.prose-answer pre code { background: none; padding: 0; color: inherit; }
+.prose-answer table { border-collapse: collapse; margin: 0.6rem 0; font-size: 0.85rem; }
+.prose-answer th, .prose-answer td { border: 1px solid var(--line); padding: 0.35rem 0.6rem; text-align: left; }
+.prose-answer th { background: #f6f3ed; }
+
+@media print {
+  body { background: white; }
+}

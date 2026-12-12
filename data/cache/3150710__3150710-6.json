@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2023,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "What is computer network? Describe the various types of network.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Topologies & network types",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Illustrate various delays which are occurring in data packet transmission.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Delays, loss & throughput",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain different network topologies in detail.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Topologies & network types",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "What is web? Explain its architecture.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "What is URL? What are its identifiers? Explain them.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "List and Explain the methods of HTTP.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "What is HTTP? Explain Nonpersistent and Persistent connections of HTTP.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Define error detection and correction.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "What is socket? Explain its importance at transport layer protocols.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Socket programming",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain User Datagram Protocol (UDP) in detail and discuss how it differs from Transmission Control Protocol (TCP).",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "UDP",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "What is the use of two dimensional parity in error detection?",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain the wave length division multiplexing in detail.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Physical layer & transmission basics",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Describe flow control and error control in TCP.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "TCP flow control",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "What is piggybacking? Explain the advantage of it.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Principles of reliable data transfer",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Write a short note on broadcast and multicast routing.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Broadcast & multicast routing",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain distance vector routing algorithm.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "Discuss the MAC sub layer Design issues?",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain datagram networks and virtual circuit networks.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Virtual circuit vs datagram networks",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain the shortest path routing algorithm.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Link-state routing",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "What is the minimum hamming distance?",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "What is medium access control sub layer?",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain in detail ISO/OSI network model with near sketch.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "What is count-to-infinity problem?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "State the difference between bit rate and baud rate.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Physical layer & transmission basics",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Describe and discuss the data link layer design issues.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3150710-6.pdf"
+}

@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2023,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain the usage of Socket class with example.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "TCP sockets (Socket, ServerSocket)",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate Statement and PreparedStatement.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "PreparedStatement",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain JSP Action tags with example.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "JSP action tags",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "What is HTTP? Explain any two HTTP request methods in detail.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Request & response handling (GET/POST)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain scripting elements of JSP.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Directives, scripting elements & implicit objects",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Write a program in which client sends string from its standard input to the server. The server reads the string, finds number of words, characters and digits of received string and sends result back to client. Use connection-oriented communication.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "TCP sockets (Socket, ServerSocket)",
+   "type": "program"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Write a JDBC Program for Employee Management application in which Consider Employee table with attributes Emp_ID, EmpName, Phone and Address, and perform followings: i) Insert multiple records using prepared statement. ii) Display all the records in reverse order.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "PreparedStatement",
+   "type": "program"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Discuss the use of CallableStatement.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "CallableStatement",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate attributes and parameters of servlet.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "ServletConfig & ServletContext",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Write a servlet code for login application using database connectivity.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Request & response handling (GET/POST)",
+   "type": "program"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain the lifecycle of filter.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Filters & FilterConfig",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Compare JSP with Servlet.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "JSP lifecycle & architecture",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "What is Session Management in servlet? Write a servlet application that demonstrates the use of cookie.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Session management & cookies",
+   "type": "program"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "What is difference between JSTL tag <c:import> and <jsp:include> action tag?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "JSTL core & SQL tags",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain any four JSTL function tags with example.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "JSTL core & SQL tags",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the JSF request processing life cycle.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "JSF architecture & lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "What is faces-config.xml? Explain it with code.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Managed beans & navigation",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "List the JSF standard validator tags and explain any three in detail.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Validators & converters",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Write a JSP application for student registration application using database connectivity.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "JSP action tags",
+   "type": "program"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "List the Hibernate annotations and explain any two Hibernate annotations in detail.",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Hibernate annotations",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "What is ORM? Explain object/relational mappings in hibernate.",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "Configuration & mapping (O/R mapping)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the architecture of Spring web MVC.",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Spring MVC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Compare Hibernate and JDBC.",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Hibernate architecture & advantages over JDBC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain Spring bean life cycle.",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Bean scopes & lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain Hibernate Architecture.",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Hibernate architecture & advantages over JDBC",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160707(5).pdf"
+}

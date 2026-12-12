@@ -1,0 +1,248 @@
+{
+ "session": "Winter",
+ "year": 2020,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain how bit rate and baud rate are related with respect to Ethernet.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Ethernet & switches",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate between connection oriented versus connection less services in networks.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Network edge & core",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the working of binary count down MAC layer protocol in detail.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain how multicasting differs from multiple unicasting in networks.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Broadcast & multicast routing",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Discriminate fully qualified domain name from partially qualified domain name.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the working of CSMA/CD protocol in detail.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "CSMA, CSMA/CD",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "A Bit steam 100100 is to be transmitted using standard CRC method with divisor value x3+x2+1. Generate the CRC code word.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "numerical"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "How switch device is different from the router?",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Ethernet & switches",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the problem of Count-to-infinity with example in distance vector routing algorithm.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "What is meant by encapsulation at transport layer?",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain flow and error control in TCP.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "TCP flow control",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "What do you mean by sub-netting and super-netting? Explain it with example",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain NAT (Network Address Translation) as a solution to IP address depletion problem.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "NAT, DHCP & ICMP",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "What is the minimum and maximum size of the TCP and UDP segment?",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain leaky bucket algorithm for the network traffic shaping.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 6,
+   "part": "a",
+   "is_or": false,
+   "text": "Is deadlock possible in TCP? If yes, when?",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 6,
+   "part": "b",
+   "is_or": false,
+   "text": "What is route aggregation? How it can be useful in Internet?",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Hierarchical routing, RIP, OSPF, BGP",
+   "type": "theory"
+  },
+  {
+   "q": 6,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the significance of the following flags present in TCP segment header: 1) URG 2) ACK 3) PSH 4) RST 5) SYN 6) FIN",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 7,
+   "part": "a",
+   "is_or": false,
+   "text": "How the Jitter is different from the delay in streaming applications?",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Delays, loss & throughput",
+   "type": "theory"
+  },
+  {
+   "q": 7,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the following TCP socket system calls: 1) socket() 2) bind() 3) listen() 4) accept()",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Socket programming",
+   "type": "theory"
+  },
+  {
+   "q": 7,
+   "part": "c",
+   "is_or": false,
+   "text": "Give the well defined port number for the following protocols: 1) SMTP 2) DNS 3) HTTP 4) POP3 5) TELNET 6) HTTPS 7) SSH",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  },
+  {
+   "q": 8,
+   "part": "a",
+   "is_or": false,
+   "text": "Is data compression is necessary at the presentation layer of OSI reference model? Explain it with proper reason.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 8,
+   "part": "b",
+   "is_or": false,
+   "text": "What do you mean by stream and datagram sockets?",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Socket programming",
+   "type": "theory"
+  },
+  {
+   "q": 8,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the hierarchical DNS system",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3150710-11.pdf"
+}

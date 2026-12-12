@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2024,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain fundamental of language processing.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Language processors & processing activities",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Define following terms: 1) Language Migrator 2) Execution gap 3) Token 4) Handle",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Language processors & processing activities",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain with examples - expansion time variables, expansion time Statements -AIF and AGO for macro programming.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Apply rule to remove left recursion from following grammar. S→ A, A→ Ad | Ae | aB | aC, B→ bBC | f, C→ g",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Construct LL(1) parsing table for following grammar. S→ iCtSeS | iCtS | a, C→ b",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe following data structures: OPTAB, SYMTAB, LITTAB and POOLTAB",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain and compare two variants of the intermediate code generated from multi pass assembler.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Intermediate code variants",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Compare top-down and bottom-up parser.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain inherited and synthesized attributes in detail with example.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Bottom-up parsing: shift-reduce, operator precedence",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Consider following assembly language program: Create equivalent machine code",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Elements of assembly language",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Compare and Contrast macro preprocessor and macro assembler.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Macro processor design & data structures",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain use and field of following tables of a macro KPDTAB, MDT, EVTAB, SSTAB",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Macro processor design & data structures",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Consider following assembly language program: Create equivalent machine code",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Elements of assembly language",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain DAG with example.",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Code optimization techniques",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain design of a linker by addressing issues of relocation and linking.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Linker design & object module",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Given a grammar, E →TA, A → +TA | ε, T →VB, B →*VB | ε, V →id | (E). Develop an LL (1) parser table and parse following string using the parsing table. id * ( id + id)",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "Discuss parameters for Activation Records",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Memory allocation & binding",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain characteristics of self-relocating programs.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Define Operator precedence grammar. Convert following production rules of grammar into suitable Operator precedence grammar. E → EAE | id, A→-|*",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Bottom-up parsing: shift-reduce, operator precedence",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain Left factoring with example.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "List out various Code Optimization techniques used in Compiler. Explain any two techniques with suitable example.",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "Code optimization techniques",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Generate Quadruple, Triple, Indirect Triple for following expression: ans=a+b*c/2.0",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Intermediate code: three-address code, quadruples, triples",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain the terms Binding and Binding Times.",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Memory allocation & binding",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain pure and impure interpreters.",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Interpreters vs compilers",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "What is Symbol table? Explain how one can organize Symbol table using Linear Data Structure?",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Phases of compiler",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160715(4).pdf"
+}

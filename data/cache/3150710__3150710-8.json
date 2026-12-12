@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2022,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "What is the difference between a host and an end system? List several different types of end systems.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Network edge & core",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain IP Address, Physical Address and Port Number in Brief.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Network devices",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Draw the layered architecture of OSI reference model and write at least two services provided by each layer of the model.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain the role of Domain Name Server (DNS) in Internet?",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain functionality of Repeater, HUB, Bridge, Switch, Router and Gateway.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Network devices",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "How end-to-end congestion control is provided by TCP.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Consider the 7-bit generator, G=10011, and suppose that D has the value 1010101010. What is the value of R?",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "numerical"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Discuss parity check for error detection in data transfer.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "List and briefly describe three types of switching fabrics used in Routers. Which, if any, can send multiple packets across the fabric in parallel?",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Router architecture",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe Go Back N and Selective Repeat protocol.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Go-Back-N & Selective Repeat",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Give difference between connection oriented and connection less services.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Circuit vs packet switching",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Why do HTTP, FTP, SMTP, and POP3 run on top of TCP rather than on UDP? Name one application that uses UDP and why?",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "UDP",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain RDT 2.0.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Principles of reliable data transfer",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Give difference between flow control verses Congestion Control.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "What is HTTP? Differentiate its persistent and non-persistent types with request-response behavior of HTTP.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain distance vector routing algorithm.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain CSMA/CD Protocol.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "CSMA, CSMA/CD",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Why are different inter-AS and intra-AS protocols used in the Internet?",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Hierarchical routing, RIP, OSPF, BGP",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain Link-State routing algorithm.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Link-state routing",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain in brief socket, multiplexing and demultiplexing.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Multiplexing & demultiplexing",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "How DHCP protocol works?",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "NAT, DHCP & ICMP",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain TCP segment structure and justify the importance of its field values.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Describe how a botnet can be created, and how it can be used for a DDoS attack.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Network edge & core",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "What do you mean by random access protocols? Explain slotted ALOHA in brief.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain IPv4 datagram format and importance of each field",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3150710-8.pdf"
+}

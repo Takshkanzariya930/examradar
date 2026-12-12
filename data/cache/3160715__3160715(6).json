@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2023,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Compare user-centric view and system-centric view of system software.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "System vs application software",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Enlist levels of System Software. Explain any two in detail.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "System vs application software",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Define Language Processing. List various phases of Language Processor. Explain each phase in detail.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Language processors & processing activities",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain the causes of Large Semantic Gap.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Language processors & processing activities",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "An assembly program contains the statement X EQU Y+25. Indicate how the EQU statement can be processed if a) Y is a back reference b) Y is a forward reference.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Elements of assembly language",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Given the source program: START 100; A DS 3; L1 MOVER AREG, B; ADD AREG, C; MOVEM AREG, D; D EQU A+1; L2 PRINT D; ORIGIN A-1; C DC '5'; ORIGIN L2+1; STOP; B DC '19'; END L1. a) Show the contents of the symbol table at the end of Pass I. b) Explain the significance of EQU and ORIGIN statement in the program and explain how they are processed by the assembler. c) Show the intermediate code generated for the program.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+   "type": "numerical"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Differentiate one pass and two pass assembler. Explain how forward references are handled in two pass assembler.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Single-pass assembler & forward references",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Compare and contrast the properties of macros and subroutines with respect to following: 1. Code space requirements 2. Execution speed",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain use of AIF and AGO with example.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Define a macro taking starting_location and N as parameters to find summation of all N numbers stored at location starting from starting_location. The result is to be stored at starting_location.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain the use of expansion time loop.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain macro definition and call in detail.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Define a Macro taking A and B as parameters to compute A=A*B+B*B+A*B.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain linking of overlay structured program.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Dynamic linking & overlays",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain Compile-and-Go loaders with example.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Write and explain an algorithm for first pass of a linker.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Linker design & object module",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain absolute loader with suitable example.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Draw the flow chart for the dynamic linking.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Dynamic linking & overlays",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "With algorithm and example, explain how relocation is performed by linker?",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Discuss dead code elimination method with suitable example.",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Code optimization techniques",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain JVM in detail.",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Java language environment & JVM",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Define Simple Phrase and Handle. Using Handle and Simple Phrase trace the bottom up parsing algorithm. Grammar is: E → T+E | T–E | T; T → T*V | T/V | V; V → a | b | c | d. String is: a - b * c + d",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Bottom-up parsing: shift-reduce, operator precedence",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Discuss the limitations of stack based memory allocation.",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Memory allocation & binding",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain classification of debuggers.",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Debuggers & debugging procedures",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Construct optimized DFA for following Regular Expression. (1*)*0(0|1)*#",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Regular expressions to DFA",
+   "type": "numerical"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160715(6).pdf"
+}

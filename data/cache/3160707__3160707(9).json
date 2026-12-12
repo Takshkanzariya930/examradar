@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2021,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain the usage of InetAddress class.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "InetAddress",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the use of PreparedStatement and CallableStatement with example.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "PreparedStatement",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain JSP page directives with example.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Directives, scripting elements & implicit objects",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Differentiate HTTP Get and Post methods.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Request & response handling (GET/POST)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain any four implicit objects of JSP.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Directives, scripting elements & implicit objects",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Write a program in which client sends string from its standard input to the server. The server reads the string, converts the string into upper case and sends back to client. Use connection-oriented communication.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "TCP sockets (Socket, ServerSocket)",
+   "type": "program"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Write a JDBC program for banking application in which consider bank table with attributes AccountNo, CustomerName, Phone and Address, and perform followings: 1. Insert two records using prepared statement. 2. Display all the records.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "PreparedStatement",
+   "type": "program"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Discuss the use of execute(), executeUpdate() and executeQuery() methods.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "Connection & Statement",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate ServletConfig and ServletContext objects.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "ServletConfig & ServletContext",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Write a servlet code which reads the student details from web page and stores it in database.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Request & response handling (GET/POST)",
+   "type": "program"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "What is Filter? List the applications of filter.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Filters & FilterConfig",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Discuss Servlet life cycle methods. Explain role of web container.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Servlet lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "What is Request Dispatcher? What is the difference between RequestDispatcher's forward() and include() method? Explain it in detail with program.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "RequestDispatcher & redirect",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "What is difference between include directive and jsp:include action tag?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "JSP action tags",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain any four JSTL core tags.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "JSTL core & SQL tags",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the JSF request processing life cycle.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "JSF architecture & lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "What is the JSF facelets? Explain any two facelets tags.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Facelets",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "List the JSF standard converter tags and explain any three in detail.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Validators & converters",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Write a JSP application for login module with reset password feature using database connectivity.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "JSTL core & SQL tags",
+   "type": "program"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "What is dependency injection? Explain in detail.",
+   "marks": 3,
+   "unit_id": "U7",
+   "topic": "Dependency injection & IoC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "What is HQL? Write difference between HQL and SQL.",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "HQL",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain Hibernate Architecture.",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Hibernate architecture & advantages over JDBC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain the features of Spring web MVC.",
+   "marks": 3,
+   "unit_id": "U7",
+   "topic": "Spring MVC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "What is ORM? Explain object/relational mappings in hibernate.",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "Configuration & mapping (O/R mapping)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain architecture of Spring MVC Framework.",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Spring MVC",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160707(9).pdf"
+}

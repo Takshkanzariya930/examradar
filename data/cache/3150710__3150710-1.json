@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2025,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Discuss throughput in Computer Network.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Delays, loss & throughput",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Enlist types of delay and define them all.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Delays, loss & throughput",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Write functions of: Repeater, Hub, Gateway, Bridge, Switch and Router",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Network devices",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Compare IPV4 and IPV6.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "IPv6",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Compare virtual circuit and datagram.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Virtual circuit vs datagram networks",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe Distance Vector Routing Algorithm.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Describe Link state Routing Algorithm.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Link-state routing",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Why HTTP server is stateless?",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Discuss Multiplexing and De multiplexing at Transport layer.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Multiplexing & demultiplexing",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Compare TCP and UDP.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "UDP",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Define the term: Unicast, Multicast and Broadcast.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Broadcast & multicast routing",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain the following TCP socket system calls: socket(), bind(), listen(), accept().",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Socket programming",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Describe TCP segment structure.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Define: bit rate and baud rate.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Physical layer & transmission basics",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Discuss NAT(Network address Translation) as solution to IP address depletion problem.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "NAT, DHCP & ICMP",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe roles and responsibilities of DNS.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "What is count to infinity problem?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Write note on E-mail.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Electronic mail: SMTP, POP3, IMAP",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Describe Go back n and selective repeat protocol.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Go-Back-N & Selective Repeat",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Discuss taking turn protocol.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Compare Persistent and non Persistent HTTP.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe CSMA protocol with Collision Detection.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "CSMA, CSMA/CD",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Discuss slotted Aloha.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Write functionalities of ARP.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "ARP & MAC addressing",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Describe CRC for error detection.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3150710-1.pdf"
+}

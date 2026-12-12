@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2022,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Which of the OSI layers handles each of the following: i) Dividing the message into segments. ii) Determining which route through the subnet to use. iii) Dividing the transmitted bit stream into frames.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Besides bandwidth and latency, what other parameter(s) is/are needed to give a good characterization of the quality of service offered by network used for (i) Online financial transaction traffic? (ii) Video streaming traffic?",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Delays, loss & throughput",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Discuss the circuit switching versus packet switching approaches for moving data through a network of links and switches.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Circuit vs packet switching",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Justify the statement, \"HTTP server is stateless\".",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "State the port number for the following application layer protocols. i) FTP ii) HTTP iii) SMTP iv) POP3",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Discuss the five layer internet protocol stack along with the functionalities of each layer in detail.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain User Datagram Protocol (UDP) in detail and discuss how it differs from Transmission Control Protocol (TCP).",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "UDP",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "For the below mentioned internet applications protocol, mention the underlying transport protocol (TCP or UDP). i) Telnet ii) FTP iii) HTTP",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "FTP",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Discuss the count-to-infinity problem in distance vector routing algorithm with example.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the class-full sub-netting with example.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Define the term unicasting, multicasting, and broadcasting.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Broadcast & multicast routing",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "What is the significance of the following flags in TCP segment? i) URG ii) SYN iii) FIN iv) PSH",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain TCP Congestion mechanism in detail.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain the UDP checksum mechanism for error detection with example.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "UDP",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "What is the relevance of Type of Service (ToS) and Time to Live (TTL) field in IPV4 packet?",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain Link State Routing algorithm in detail.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Link-state routing",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "What are the three most important network-layer functions in a virtual-circuit network?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Virtual circuit vs datagram networks",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain Route Summarization or Route Aggregation in network layer.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Hierarchical routing, RIP, OSPF, BGP",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Demonstrate the various error detection techniques at data link layer with example.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "What is the purpose of Address Resolution Protocol (ARP) and Network Address Translation (NAT)?",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "ARP & MAC addressing",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the following static channel allocations mechanisms: i) TDMA ii) FDMA",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain p-persistent CSMA protocol in detail.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "CSMA, CSMA/CD",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Data link protocols almost always put CRC in a trailer rather than in a header. Why?",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "State the difference between bit rate and baud rate.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Physical layer & transmission basics",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Discuss the working of slotted aloha along with its efficiency in terms of channel utilization.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3150710-7.pdf"
+}

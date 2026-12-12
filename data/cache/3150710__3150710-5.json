@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2023,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "What is protocol? How it is different than standard?",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain different networking devices.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Network devices",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Draw and explain different layers of OSI Model.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Find transmission delay for transmission of 1500 bytes (12000 bits) using a transmission rate of 100Mbps.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Delays, loss & throughput",
+   "type": "numerical"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate between connection oriented and connection less service.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Circuit vs packet switching",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain different types of CSMA with suitable example.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "CSMA, CSMA/CD",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain HTTP and DNS in detail.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain the term piggybacking and congestion.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Compare Datagram and virtual circuit.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Virtual circuit vs datagram networks",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "What is IP address? Explain different classes of IP address.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "What is the functionality of Router, Bridge and Gateway?",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Network devices",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "What is subnet? What are the benefits of creating subnets?",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Generate CRC code for message 1101010101. Given generator polynomial is x4+x2+1.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "numerical"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "What is store and forward packet switching?",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Circuit vs packet switching",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "What are the services provided to transport layer by the network layer?",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Router architecture",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain distance vector routing with suitable example.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain the problem of Count-to-infinity with example.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Discuss optimality principle with example.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Link-state routing",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain Link state routing with suitable example.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Link-state routing",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain LRC with suitable example.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Compare IPV4 and IPV6.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "IPv6",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the hierarchical DNS system.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain flow and error control in TCP.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "TCP flow control",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Compare TCP and UDP.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "UDP",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Write note on: 802.3 Ethernet.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Ethernet & switches",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3150710-5.pdf"
+}

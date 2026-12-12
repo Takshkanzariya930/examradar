@@ -1,0 +1,47 @@
+{
+  "subjects": [
+    {
+      "code": "3150710",
+      "name": "Computer Networks",
+      "folder": "CN",
+      "semester": 5,
+      "units": [
+        {"id": "U1", "name": "Introduction & Network Fundamentals", "topics": ["Network edge & core", "Delays, loss & throughput", "Protocol layers: OSI & TCP/IP", "Topologies & network types", "Network devices", "Circuit vs packet switching", "Physical layer & transmission basics"]},
+        {"id": "U2", "name": "Application Layer", "topics": ["Network application architectures (client-server, P2P)", "HTTP & Web, cookies, caching", "FTP", "Electronic mail: SMTP, POP3, IMAP", "DNS", "Socket programming"]},
+        {"id": "U3", "name": "Transport Layer", "topics": ["Multiplexing & demultiplexing", "UDP", "Principles of reliable data transfer", "Go-Back-N & Selective Repeat", "TCP segment structure & connection management", "TCP RTT estimation & timeout", "TCP flow control", "Congestion control"]},
+        {"id": "U4", "name": "Network Layer", "topics": ["Virtual circuit vs datagram networks", "Router architecture", "IPv4 addressing, subnetting & fragmentation", "IPv6", "NAT, DHCP & ICMP", "Link-state routing", "Distance-vector routing & count-to-infinity", "Hierarchical routing, RIP, OSPF, BGP", "Broadcast & multicast routing"]},
+        {"id": "U5", "name": "Link Layer", "topics": ["Error detection & correction: parity, CRC, checksum", "Multiple access: ALOHA, slotted ALOHA", "CSMA, CSMA/CD", "ARP & MAC addressing", "Ethernet & switches", "VLANs"]}
+      ]
+    },
+    {
+      "code": "3160707",
+      "name": "Advanced Java Programming",
+      "folder": "Java",
+      "semester": 6,
+      "units": [
+        {"id": "U1", "name": "Java Networking", "topics": ["URL & URLConnection", "InetAddress", "TCP sockets (Socket, ServerSocket)", "UDP sockets (DatagramSocket)", "Multi-client servers"]},
+        {"id": "U2", "name": "JDBC Programming", "topics": ["JDBC architecture & driver types", "Connection & Statement", "PreparedStatement", "CallableStatement", "ResultSet & metadata", "Transactions & batch processing"]},
+        {"id": "U3", "name": "Servlet API", "topics": ["Servlet lifecycle", "Request & response handling (GET/POST)", "ServletConfig & ServletContext", "Session management & cookies", "Filters & FilterConfig", "RequestDispatcher & redirect", "Deployment descriptor (web.xml)"]},
+        {"id": "U4", "name": "Java Server Pages", "topics": ["JSP lifecycle & architecture", "Directives, scripting elements & implicit objects", "JSP action tags", "JavaBeans in JSP", "Expression Language (EL)", "JSTL core & SQL tags", "Custom tags"]},
+        {"id": "U5", "name": "JavaServer Faces", "topics": ["JSF architecture & lifecycle", "JSF UI component tags", "Validators & converters", "Managed beans & navigation", "Facelets"]},
+        {"id": "U6", "name": "Hibernate", "topics": ["Hibernate architecture & advantages over JDBC", "Configuration & mapping (O/R mapping)", "HQL", "Hibernate annotations"]},
+        {"id": "U7", "name": "Spring Framework", "topics": ["Spring architecture & modules", "Dependency injection & IoC", "Spring MVC", "AOP", "Bean scopes & lifecycle"]}
+      ]
+    },
+    {
+      "code": "3160715",
+      "name": "System Software",
+      "folder": "System Software",
+      "semester": 6,
+      "units": [
+        {"id": "U1", "name": "Introduction to System Software", "topics": ["System vs application software", "Language processors & processing activities", "Fundamentals of language specification", "Language processor development tools (LEX, YACC)"]},
+        {"id": "U2", "name": "Assemblers", "topics": ["Elements of assembly language", "Assembler design: pass structure", "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)", "Single-pass assembler & forward references", "Intermediate code variants"]},
+        {"id": "U3", "name": "Macro Processors", "topics": ["Macro definition & call, expansion", "Nested macros & advanced macro facilities", "Macro processor design & data structures"]},
+        {"id": "U4", "name": "Linkers & Loaders", "topics": ["Relocation & linking concepts", "Linker design & object module", "Loader types: absolute, relocating, direct linking", "Dynamic linking & overlays"]},
+        {"id": "U5", "name": "Scanning & Parsing", "topics": ["Lexical analysis & finite automata", "Regular expressions to DFA", "Top-down parsing: recursive descent, LL(1)", "Bottom-up parsing: shift-reduce, operator precedence", "LR parsers (SLR, LALR)", "FIRST & FOLLOW"]},
+        {"id": "U6", "name": "Compilers", "topics": ["Phases of compiler", "Memory allocation & binding", "Intermediate code: three-address code, quadruples, triples", "Code optimization techniques", "Code generation", "Compilation of expressions & control structures"]},
+        {"id": "U7", "name": "Interpreters, Debuggers & Device Drivers", "topics": ["Interpreters vs compilers", "Debuggers & debugging procedures", "Device drivers", "Java language environment & JVM"]}
+      ]
+    }
+  ]
+}

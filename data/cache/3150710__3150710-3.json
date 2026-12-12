@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2024,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Define the Following Terms: 1 Local area network 2. Throughput 3. Repeater",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Network edge & core",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain various types of delay occur in transmission.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Delays, loss & throughput",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "List down different types of topology and explain any three topologies with advantages and disadvantages.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Topologies & network types",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Write a short note on DNS and its resolution techniques.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate Circuit Switching and Packet Switching",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Circuit vs packet switching",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Define HTTP and compare its persistent and non-persistent types with request-response behavior.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain SMTP protocol in details.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Electronic mail: SMTP, POP3, IMAP",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "List down various services provided at transport layer",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Multiplexing & demultiplexing",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Provide the Port number and Transport layer Protocol associated with the following Application Layer Services: 1. Telnet 2. SMTP 3. HTTP 4. DNS",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Multiplexing & demultiplexing",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain TCP Congestion control in detail",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "How the encapsulation is done in the transport layer?",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain flow control and Error Control.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "TCP flow control",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Write short note on User datagram protocol.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "UDP",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Enlist IP address range and subnet mask value for class A, B and C. How many hosts can be connected for the 188.21.0.0 network?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Compare virtual circuit networks and datagram networks",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Virtual circuit vs datagram networks",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe Go Back N and Selective Repeat protocol.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Go-Back-N & Selective Repeat",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "Differentiate connection oriented and connection less services.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Virtual circuit vs datagram networks",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain the following system calls. (i) socket () (ii) bind ()",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Socket programming",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Draw and Explain IPv4 Datagram header fields.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Describe the distinctions between multicasting and multiple unicasting within network communication.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Broadcast & multicast routing",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "A CRC 100110001 is received by the receiver. The divisor value is 1101. Show that error is detected at the receiver side.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "numerical"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Define the term random access protocols? Explain slotted ALOHA in brief.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "An ISP is providing 150.80.0.0/16 block to 2600 customers. What will be the assigned IP address 1002th customers if it provided in the sequence by that ISP.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "numerical"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain bit stuffing with an example.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Ethernet & switches",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain importance of TCP segment structure and its fields.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3150710-3.pdf"
+}

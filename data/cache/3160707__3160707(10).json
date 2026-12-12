@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2026,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "What is JSF? List and explain its features.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "JSF architecture & lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate ServletConfig and ServletContext.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "ServletConfig & ServletContext",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "What is JDBC driver? Explain its role and compare various JDBC drivers",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "JDBC architecture & driver types",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "List and Compare different Sockets",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "TCP sockets (Socket, ServerSocket)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain any four implicit objects of JSP.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Directives, scripting elements & implicit objects",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Write a java program where client sends a string as a message and sever Uppercase the received message from client. And send back to the client.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "TCP sockets (Socket, ServerSocket)",
+   "type": "program"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Write a java program where client sends a string as a message and sever counts the Words in the received message from client. Server sends this value back to the client.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "TCP sockets (Socket, ServerSocket)",
+   "type": "program"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "What is difference between include directive and jsp:include action tag?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "JSP action tags",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Discuss the execute(), executeUpdate() and executeQuery() methods.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Connection & Statement",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "What is Session Management in servlet? Write a servlet application that demonstrates the use of cookie.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Session management & cookies",
+   "type": "program"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "What are the directive tags of JSP?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Directives, scripting elements & implicit objects",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "List and explain Classes used for metadata of database with example",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "ResultSet & metadata",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Write a servlet code which reads the employee details from web page and update it in database.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Request & response handling (GET/POST)",
+   "type": "program"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "What is the JSF facelets? Explain any two facelets tags.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Facelets",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Write a java code to show the use of JSF action event",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Managed beans & navigation",
+   "type": "program"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Discuss various stages of JSP life cycle.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "JSP lifecycle & architecture",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "What is a custom tag? Explain the life cycle of tag handler.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Custom tags",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain any four JSTL core tags.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "JSTL core & SQL tags",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Write a JSP application for user registration module with reset password feature using database connectivity.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "JavaBeans in JSP",
+   "type": "program"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "What is hibernate? What are the benefits of using it?",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Hibernate architecture & advantages over JDBC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "What is Spring Bean? How can you create bean in Spring boot?",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Bean scopes & lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "What are the advantages of Spring MVC? Explain the flow of Spring Web MVC.",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Spring MVC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "What is ORM? Explain object/relational mappings in hibernate",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Configuration & mapping (O/R mapping)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "What is dependency Injection? What is the role IoC container in Spring?",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Dependency injection & IoC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain the Spring Web MVC framework controllers",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Spring MVC",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160707(10).pdf"
+}

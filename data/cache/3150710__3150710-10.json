@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2021,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Discuss throughput in the network.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Delays, loss & throughput",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate TCP/IP protocol stack and OSI Reference model of the computer network.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "How does the reservation protocol work to control access of the medium? Discuss the disadvantages of it.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Define Unicasting, Multicasting and Broadcasting.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Broadcast & multicast routing",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Discriminate fully qualified domain name from partially qualified domain name.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "How the p-persistent is different from 1-persistent in CSMA/CD? Explain how the Backoff time is set in the case of collision.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "CSMA, CSMA/CD",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain the working mechanism of the binary countdown protocol. Which limitation of bitmap protocol is overcome by it?",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Bit stream 10011101 is to be transmitted using the standard CRC method with divisor value x3+1. Generate the CRC code word.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "numerical"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Why the virtual circuit is to be set up for transmission of message in TCP protocol?",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain Distance Vector routing protocol.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "How the encapsulation is done in the transport layer?",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Multiplexing & demultiplexing",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "What is subnetting? Why is it required?",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain Link State routing protocol.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Link-state routing",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "How does store-n-forward technique work at network layer?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Virtual circuit vs datagram networks",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Discuss the various measures which are used to compute the cost between two routers of the network.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Link-state routing",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain TCP Congestion control in detail.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "How many subnets can be created for the subnet mask 255.255.255.224? Which IP address class these subnet does belong to?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "numerical"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "What is process-to-process delivery in transport layer? Why do we require it though host-to-host delivery is provided by the network layer?",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Multiplexing & demultiplexing",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain User Datagram Protocol.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "UDP",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Why the data encryption is necessary at the presentation layer of OSI reference model?",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "How does chock packet technique work for congestion control?",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "What is POP3 protocol? How the limitations of POP3 protocols are overcome by IMAP?",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Electronic mail: SMTP, POP3, IMAP",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Why data compression is necessary at the presentation layer of OSI reference model?",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Differentiate Congestion control and flow control.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain MIME structure for electronic mail.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Electronic mail: SMTP, POP3, IMAP",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3150710-10.pdf"
+}

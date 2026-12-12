@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2026,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "What is client-server architecture? List its applications on the Internet.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "Network application architectures (client-server, P2P)",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Illustrate the working of the SMTP protocol with a simple example.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Electronic mail: SMTP, POP3, IMAP",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the OSI model in detail and compare it with the TCP/IP model.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Define network topology. Explain star topology in detail.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Topologies & network types",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "How TCP estimates RTT (Round Trip Time)?",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "TCP RTT estimation & timeout",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the formats of HTTP request and HTTP response messages.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain various services provided by DNS.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Describe Hierarchical Routing.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Hierarchical routing, RIP, OSPF, BGP",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate network edge and network core.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Network edge & core",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain Parity Checks and CRC with simple examples.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Describe the internal hardware structure of a router.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Router architecture",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Differentiate nodal processing delay, queuing delay, transmission delay and propagation delay.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Delays, loss & throughput",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain CSMA/CD protocol.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "CSMA, CSMA/CD",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "What is fragmentation in IP? Explain briefly.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "What is Slotted ALOHA? How it differs from Pure ALOHA?",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain how TCP handles flow control and congestion control.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "What is hop count? Explain its role in routing.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "What is VLAN? Explain its advantages and working.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "VLANs",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain the concept of multiplexing and demultiplexing by TCP in detail.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Multiplexing & demultiplexing",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "RIP is Intra-AS Routing protocol in the Internet. True or False? Justify your answer.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Hierarchical routing, RIP, OSPF, BGP",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Discuss the applications of UDP.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "UDP",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Write a short note on IP addressing and forwarding.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "In Datagram Networks, packets sent from one end system to another may follow different paths through the network and may arrive out of order. True or False? Justify your answer.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Virtual circuit vs datagram networks",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Discuss three-way handshaking process in TCP.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Write a short note on Broadcast and Multicast routing.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Broadcast & multicast routing",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3150710.pdf"
+}

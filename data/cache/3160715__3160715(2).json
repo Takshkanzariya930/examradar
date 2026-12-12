@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2025,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Define following: 1) Specification Gap 2) Language Processor 3) Language Migrator",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Language processors & processing activities",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate Problem Oriented Languages and Procedure Oriented Languages.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "System vs application software",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe System Software Development with appropriate diagram.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Language processor development tools (LEX, YACC)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Define Left Recursion. Remove Left Recursion from the following grammar: A→Ax|Ay|AB|c|d, B→e",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Construct LL(1) Parsing table for the following grammar: S → aAC | Bb, A → eD, B → f | g, C → h | i, D → bE | ε, E → eD | dD",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain advanced assembler directives with suitable example.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Elements of assembly language",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Consider following assembly language program: (i) Write equivalent machine code (ii) Write Intermediate code using Variant-I representation. START 200, READ A, READ B, MOVER BREG, A, MULT BREG, B, MOVEM BREG, C, STOP, A DS 1, B DS 1, C DS 1, END",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Intermediate code variants",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Write a macro with parameters A, B, C and D. Calculate A * B + C * D in AREG.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain nested macro call with example.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain expansion time loops in macro.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Compare features of subroutine and macro.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain positional parameter, keyword parameter and default value parameter.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain expansion time statements AIF, AGO and ANOP.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Compare loader and linker.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain Bootstrap loader.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "What is Overlay? Explain the execution of an overlay structured program.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Dynamic linking & overlays",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain Compile-and-Go loader.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Consider an object module with three programs A, B and C, located at following addresses: Program Address: A 200-250, B 302-370, C 480-533. The load address is 300 for the executable A, B and C to be generated. Find: i) Size of each Program ii) Load origin of each program iii) Relocation Factor for each Program",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "numerical"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain self-relocating program.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain analysis phase of an assembler.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "Assembler design: pass structure",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Write quadruple representation for the following expression: Result = -w * x + -y * z",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "Intermediate code: three-address code, quadruples, triples",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain pure and impure interpreters.",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Interpreters vs compilers",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Compare one pass assembler and two pass assemblers.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Describe static binding and dynamic binding.",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "Memory allocation & binding",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Describe JVM with appropriate diagram.",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Java language environment & JVM",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160715(2).pdf"
+}

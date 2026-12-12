@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2026,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Define Data Communication and explain the basic components involved in a data communication system.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Network edge & core",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain TCP/IP Model with suitable example and neat diagram.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain different types of network topologies and types of networks.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Topologies & network types",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "What is Client-Server paradigm? Explain its basic working with an example.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "Network application architectures (client-server, P2P)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the basics of socket programming. Differentiate between TCP and UDP sockets.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Socket programming",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the history and evolution of computer networks. Also describe different types of networks with suitable examples.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Topologies & network types",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain the working of DNS (Domain Name System) with a neat diagram. Also describe its role in Internet applications.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "What is an IP Datagram? Explain its basic structure.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain different types of delays in a network.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Delays, loss & throughput",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain different routing algorithms in detail. Compare Distance-Vector, Link-State, and Path-Vector routing.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "What is port addressing? Explain its role in process-to-process communication.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Multiplexing & demultiplexing",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain flow control and error control mechanisms used in the transport layer.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "TCP flow control",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Describe the congestion control mechanisms in TCP. Explain how congestion is detected and controlled using different policies.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Differentiate between IPv4 and IPv6 addressing.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "IPv6",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain ARP and ICMP protocols with their functions in a network.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "NAT, DHCP & ICMP",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain forwarding and switching in computer networks. Also describe how routing protocols like RIP, OSPF, and BGP help in packet delivery.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Hierarchical routing, RIP, OSPF, BGP",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "What is multiplexing and demultiplexing in the transport layer? Explain briefly.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Multiplexing & demultiplexing",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain the TCP segment structure with the help of a neat diagram.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain process-to-process communication in the transport layer. Also describe connection establishment and termination in TCP with a suitable diagram.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "What is framing in data link control? Explain its purpose.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain any two error detection and correction techniques.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain different media access control protocols. Discuss Random access, Controlled access, and Channelization techniques with examples.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "What is VLAN? State its advantages.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "VLANs",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Differentiate between Hub, Switch, and Router.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Ethernet & switches",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain error detection and correction techniques in data link control. Discuss Parity Check, CRC, Checksum, and Hamming Code with their working principles.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3150710-12.pdf"
+}

@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2025,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "What is packet switching network? How does it differ from packet switching?",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Circuit vs packet switching",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "What is topology in compute network? Differentiate star topology from mesh topology.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Topologies & network types",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Why OSI reference model is known as the layer architecture? What are the functions of layers of OSI reference model?",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Protocol layers: OSI & TCP/IP",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain IMAP Protocol for email communication.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "Electronic mail: SMTP, POP3, IMAP",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "What is congestion control? How does it differ from flow control?",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Describe HTTP request and response message format in brief.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "HTTP & Web, cookies, caching",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "What is DNS? How does DNS work? Explain the hierarchy of DNS servers.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "DNS",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "What is port address in transport layer? How does it help in Process-to-process delivery at transport layer?",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Multiplexing & demultiplexing",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "How does congestion impact network performance, and what metrics are used to detect congestion?",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Congestion control",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the following system calls: socket(), bind(), listen(), accept(), connect(), send(), recv() ?",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Socket programming",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "What is connection-less service? How does packet delivery connection-less services does differ from connection-oriented services?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Virtual circuit vs datagram networks",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Describe the process of establishing a TCP connection using the three-way handshake.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "TCP segment structure & connection management",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain the various fields of UDP header. What are the advantages and disadvantages of UDP over TCP?",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "UDP",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "How many maximum number of hosts can be connected in a single class B and C network?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate multicasting and broadcasting.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Broadcast & multicast routing",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "How routing table is built in link state routing protocol? Explain the steps in detail with figure and example.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Link-state routing",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "How physical addresses are different from logical addresses?",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "ARP & MAC addressing",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "What is subnetting? What is the subnet masks values for creating 4 and 8 subnets in class c network?",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "IPv4 addressing, subnetting & fragmentation",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "How the vector of distance for each router is built in distance vector routing protocol? What is count-to-infinity problem in it?",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Distance-vector routing & count-to-infinity",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Differentiate fix size and variable size framing.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "What is flow control? How stop-n-wait protocol does work for flow control?",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Principles of reliable data transfer",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain selective repeat protocol with the concept of sliding window.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Go-Back-N & Selective Repeat",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "What is piggybacking in flow control?",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Principles of reliable data transfer",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "A bit stream 10011101 is transmitted using standard CRC Method. The divisor is 1001. Show the CRC codeword is generated at sender side.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Error detection & correction: parity, CRC, checksum",
+   "type": "numerical"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "What is collision? How collision can be avoided using bit-map protocol? Explain with example.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Multiple access: ALOHA, slotted ALOHA",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3150710-2.pdf"
+}

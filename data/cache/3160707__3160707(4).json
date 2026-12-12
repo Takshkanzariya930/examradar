@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2024,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain URL and URLConnection class with example.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "URL & URLConnection",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain Statement and PreparedStatement with example.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "PreparedStatement",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "What is Request Dispatcher? What is the difference between Request dispatcher's forward() and include() method? Explain it in detail with program.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "RequestDispatcher & redirect",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "What is Deployment descriptor (web.xml) in servlet? Explain with code.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Deployment descriptor (web.xml)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "What is JDBC? Explain the types of JDBC drivers.",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "JDBC architecture & driver types",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Write a client-server program using TCP/UDP sockets to echo the message send by the client.",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "TCP sockets (Socket, ServerSocket)",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Write a TCP program in which client sends string from its standard input to the server. The server reads the string, converts the string into upper case and sends back to client",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "TCP sockets (Socket, ServerSocket)",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain difference between ServletConfig and ServletContext object",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "ServletConfig & ServletContext",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain JSP life cycle phases.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "JSP lifecycle & architecture",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "What is CallableStatement? Explain how to use it to call a stored procedure with proper example.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "CallableStatement",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Compare JSP and Servlet.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "JSP lifecycle & architecture",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain Servlet Life Cycle with example and demonstrate every state in detail.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Servlet lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Write a Login servlet. Take input username and password from html file login.html and authenticate the user. Write the web.xml.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Request & response handling (GET/POST)",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain any three JSTL Core tags.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "JSTL core & SQL tags",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "What is Filter? Explain Filter API.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Filters & FilterConfig",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "What is session? List and explain different ways to manage the session.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Session management & cookies",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "What is difference between include directive and jsp:include action tag?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "JSP action tags",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "What is HQL? Write difference between HQL and SQL.",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "HQL",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Draw the JSF request processing life cycle and briefly give the function of each phase.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "JSF architecture & lifecycle",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "What is ORM? Explain object/relational mappings in hibernate.",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Configuration & mapping (O/R mapping)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "What is the JSF facelets? Explain any two facelets tags.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Facelets",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain architecture of Spring MVC Framework.",
+   "marks": 7,
+   "unit_id": "U7",
+   "topic": "Spring MVC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "What is Dependency Injection?",
+   "marks": 3,
+   "unit_id": "U7",
+   "topic": "Dependency injection & IoC",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "List the JSF validation tags and explain any two.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Validators & converters",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain Hibernate architecture in detail.",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Hibernate architecture & advantages over JDBC",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160707(4).pdf"
+}

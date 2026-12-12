@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2022,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Differentiate Compiler and Interpreter.",
+   "marks": 3,
+   "unit_id": "U7",
+   "topic": "Interpreters vs compilers",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Define following terms: 1)Linker 2)Loader 3) Parser 4)Assembler",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain phases of Compiler with suitable example.",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Phases of compiler",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "What is a Symbol Table?",
+   "marks": 3,
+   "unit_id": "U6",
+   "topic": "Phases of compiler",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Define following terms: 1)Semantic Gap 2)Execution Gap",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "Language processors & processing activities",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Find First and Follow Set from following grammar S-> Aa|bAc|Bc|bBa A-> d B-> d Check grammar is LL(1) or not?",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "FIRST & FOLLOW",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Find First and Follow Set from following grammar S-> AaAb|BbBa A-> € B-> € Check grammar is LL(1) or not?",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "FIRST & FOLLOW",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "What is a semantic expansion?",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "List out advantages and disadvantages of macro.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Draw a flowchart and explain a simple one pass macro processor.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Macro processor design & data structures",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "What is a macro?",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain recursive macro with example.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain design of macro preprocessor.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Macro processor design & data structures",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "What is a macro preprocessor?",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Macro processor design & data structures",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Define following terms: 1)START 2)END 3)BYTE 4)WORD",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Elements of assembly language",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the tasks performed by the PASS-1 and PASS-2 assembler?",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "What is backtracking?",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Define following terms: 1)OPTAB 2)SYMTAB 3)LITAB 4)POOLTAB",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain forward reference with suitable examples. How to solve it using back-patching?",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Single-pass assembler & forward references",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain types of grammar.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Fundamentals of language specification",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Differentiate Absolute loader and Direct linking loader.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain any three Code Optimization Techniques.",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Code optimization techniques",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain Ambiguous grammar with any suitable example.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Fundamentals of language specification",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "List out advantages of Relocating loader.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Write Quadruple, Triples and Indirect Triples for expression, x= -a*b+ -a*b",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Intermediate code: three-address code, quadruples, triples",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160715(7).pdf"
+}

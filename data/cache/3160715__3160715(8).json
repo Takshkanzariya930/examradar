@@ -1,0 +1,258 @@
+{
+ "session": "Summer",
+ "year": 2022,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Define system software. Give difference between system software and application software.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "System vs application software",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the user-centric view and system-centric view of system software.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "System vs application software",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain lexical, syntax and semantic analysis with example.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Lexical analysis & finite automata",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain the following. 1. ORIGIN 2. EQU 3. LTORG",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "Elements of assembly language",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Show the difference between positional parameter and keyword parameter in macro.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "Compare variant I and variant II of intermediate code.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Intermediate code variants",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Given the source program: START 200 / MOVER AREG, ='5' / MOVEM AREG, M / L1 MOVER AREG, ='2' / ORIGIN L1+3 / LTORG / NEXT ADD AREG, ='1' / SUB BREG, ='2' / BC LT, BACK / LTORG / BACK EQU L1 / ORIGIN NEXT+5 / MULT CREG, ='4' / STOP / X DS 1 / END. 1. Show the content of symbol table generated at the end of pass I. 2. Show the intermediate code generated for the program.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+   "type": "numerical"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "Compare and contrast the properties of macros and subroutines with respect to following criterion. 1. Code space requirement 2. Execution speed 3. Processing requirement by assembler 4. Flexibility",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "What is program relocation? How it is performed?",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "List and explain all the tables used in macro preprocessor.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Macro processor design & data structures",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Demonstrate the use of AIF and AGO.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain in brief about self relocating program.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "List and explain all the task involved in macro expansion.",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain compile-and-go loaders in brief.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "What is debugger? Explain different types of error in program.",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Debuggers & debugging procedures",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "What is overlay? Explain the linking of overlay structured program performed.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Dynamic linking & overlays",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "Differentiate between linker and loader.",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Linker design & object module",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "Differentiate pure and impure interpreter.",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Interpreters vs compilers",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Write and explain an algorithm for first pass of the Linker program.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Linker design & object module",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Explain Ambiguous Grammar.",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Eliminate left recursion from the following grammar. S → Aa / b, A → Ac / Sd / ∈",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "numerical"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "What is optimizing transformation? discuss various optimizing transformations.",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Code optimization techniques",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Define the following. 1. Finite state automaton 2. Regular expression 3. Operator grammar",
+   "marks": 3,
+   "unit_id": "U5",
+   "topic": "Lexical analysis & finite automata",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain in brief about causes of large semantic gap.",
+   "marks": 4,
+   "unit_id": "U6",
+   "topic": "Compilation of expressions & control structures",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain recursive descendent parsing algorithm.",
+   "marks": 7,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160715(8).pdf"
+}

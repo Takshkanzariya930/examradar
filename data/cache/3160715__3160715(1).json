@@ -1,0 +1,258 @@
+{
+ "session": "Winter",
+ "year": 2025,
+ "questions": [
+  {
+   "q": 1,
+   "part": "a",
+   "is_or": false,
+   "text": "Define the following terms: i) System Programming ii) Logical Address Space iii) Device Driver",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "System vs application software",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "b",
+   "is_or": false,
+   "text": "Discuss the various recent trends in software development.",
+   "marks": 4,
+   "unit_id": "U1",
+   "topic": "System vs application software",
+   "type": "theory"
+  },
+  {
+   "q": 1,
+   "part": "c",
+   "is_or": false,
+   "text": "Explain the role of symbol table data structure in language processor and also, discuss how one can organize the symbol table using linear data structure?",
+   "marks": 7,
+   "unit_id": "U1",
+   "topic": "Language processors & processing activities",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "a",
+   "is_or": false,
+   "text": "Discuss various desirable properties of an intermediate representation (IR) of a code in language processor.",
+   "marks": 3,
+   "unit_id": "U2",
+   "topic": "Intermediate code variants",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the following assembler directives: i) END ii) ORIGIN",
+   "marks": 4,
+   "unit_id": "U2",
+   "topic": "Elements of assembly language",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": false,
+   "text": "An assembly program contains the statement A EQU B+10. Indicate how the EQU statement can be processed if i) B is a back reference ii) B is a forward reference",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Single-pass assembler & forward references",
+   "type": "theory"
+  },
+  {
+   "q": 2,
+   "part": "c",
+   "is_or": true,
+   "text": "Discuss in detail the various data structures involved in PASS-I of the assembler.",
+   "marks": 7,
+   "unit_id": "U2",
+   "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": false,
+   "text": "What do you mean by lexical and semantic macro expansion?",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain nested macro call with example.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": false,
+   "text": "Compare and contrast the properties of macros and subroutines with respect to the following: i) code space requirements ii) execution speed iii) processing required by the assembler",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Macro definition & call, expansion",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "a",
+   "is_or": true,
+   "text": "Draw the schematic design of a macro preprocessor.",
+   "marks": 3,
+   "unit_id": "U3",
+   "topic": "Macro processor design & data structures",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "b",
+   "is_or": true,
+   "text": "Explain the use of REPT and IRP statement in macros.",
+   "marks": 4,
+   "unit_id": "U3",
+   "topic": "Nested macros & advanced macro facilities",
+   "type": "theory"
+  },
+  {
+   "q": 3,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain the various attributes of the following tables involved in macro preprocessor. i) MNT ii) KPDTAB iii) SSTAB iv) EVTAB",
+   "marks": 7,
+   "unit_id": "U3",
+   "topic": "Macro processor design & data structures",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": false,
+   "text": "What do you mean by non relocatable program?",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain absolute loader with suitable example.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Loader types: absolute, relocating, direct linking",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": false,
+   "text": "Discuss in detail how linker resolves the external references.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Linker design & object module",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "a",
+   "is_or": true,
+   "text": "Define the following terms. i) Overlay program ii) Relocating loader iii) Program relocation",
+   "marks": 3,
+   "unit_id": "U4",
+   "topic": "Dynamic linking & overlays",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "b",
+   "is_or": true,
+   "text": "A self-relocating program needs to find its load address before it can execute its relocating logic. Comment on how this information can be determined by the program.",
+   "marks": 4,
+   "unit_id": "U4",
+   "topic": "Relocation & linking concepts",
+   "type": "theory"
+  },
+  {
+   "q": 4,
+   "part": "c",
+   "is_or": true,
+   "text": "Explain various components of an object module.",
+   "marks": 7,
+   "unit_id": "U4",
+   "topic": "Linker design & object module",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": false,
+   "text": "Describe the ambiguity in grammar specification.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Fundamentals of language specification",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": false,
+   "text": "Explain the difference between pure and impure interpreter.",
+   "marks": 4,
+   "unit_id": "U7",
+   "topic": "Interpreters vs compilers",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": false,
+   "text": "Demonstrate the use of triples and quadruples representation used in compiler with suitable example.",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Intermediate code: three-address code, quadruples, triples",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "a",
+   "is_or": true,
+   "text": "Explain the role of LEX and YACC utility.",
+   "marks": 3,
+   "unit_id": "U1",
+   "topic": "Language processor development tools (LEX, YACC)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "b",
+   "is_or": true,
+   "text": "Discuss the top down parsing without backtracking with example.",
+   "marks": 4,
+   "unit_id": "U5",
+   "topic": "Top-down parsing: recursive descent, LL(1)",
+   "type": "theory"
+  },
+  {
+   "q": 5,
+   "part": "c",
+   "is_or": true,
+   "text": "Discuss various optimizing transformation techniques commonly used in compilers.",
+   "marks": 7,
+   "unit_id": "U6",
+   "topic": "Code optimization techniques",
+   "type": "theory"
+  }
+ ],
+ "model": "glm-5.3-flash",
+ "file": "3160715(1).pdf"
+}
