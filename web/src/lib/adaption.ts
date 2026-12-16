@@ -11,9 +11,11 @@ interface ChatOpts {
   schema?: { name: string; schema: object };
   maxTokens?: number;
   temperature?: number;
+  /** Per-model time limit, so a slow model fails over to the next one before the route times out. */
+  timeoutMs?: number;
 }
 
-export async function chat({ messages, schema, maxTokens = 8000, temperature = 0.4 }: ChatOpts): Promise<string> {
+export async function chat({ messages, schema, maxTokens = 8000, temperature = 0.4, timeoutMs = 40_000 }: ChatOpts): Promise<string> {
   const key = process.env.ADAPTION_API_KEY;
   if (!key) throw new Error("ADAPTION_API_KEY is not set");
   let lastErr: unknown;
@@ -30,6 +32,7 @@ export async function chat({ messages, schema, maxTokens = 8000, temperature = 0
           reasoning_effort: "low",
           ...(schema && { response_format: { type: "json_schema", json_schema: { ...schema, strict: true } } }),
         }),
+        signal: AbortSignal.timeout(timeoutMs),
       });
       if (!res.ok) throw new Error(`${model}: HTTP ${res.status} ${(await res.text()).slice(0, 200)}`);
       const data = await res.json();

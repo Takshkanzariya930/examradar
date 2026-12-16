@@ -1,5 +1,6 @@
 import { extractText, getDocumentProxy } from "unpdf";
 import { chat } from "@/lib/adaption";
+import { cacheGet, cacheKey, cacheSet, limit } from "@/lib/guard";
 
 export const maxDuration = 120;
 
@@ -43,9 +44,15 @@ export async function POST(req: Request) {
   if (file.size > MAX_BYTES) return Response.json({ error: `${file.name} is larger than 4 MB` }, { status: 413 });
   if (!file.name.toLowerCase().endsWith(".pdf")) return Response.json({ error: `${file.name} is not a PDF` }, { status: 415 });
 
+  const bytes = new Uint8Array(await file.arrayBuffer());
+  // Many students upload the same GTU papers: reuse the extraction for an identical file.
+  const key = cacheKey("extract", Buffer.from(bytes).toString("base64"));
+  const cached = await cacheGet<object>(key);
+  if (cached) return Response.json({ file: file.name, ...cached });
+
   let text: string;
   try {
-    const pdf = await getDocumentProxy(new Uint8Array(await file.arrayBuffer()));
+    const pdf = await getDocumentProxy(bytes);
     text = (await extractText(pdf, { mergePages: true })).text;
   } catch {
     return Response.json({ error: `Could not read ${file.name}. Is it a valid PDF?` }, { status: 422 });
@@ -57,6 +64,9 @@ export async function POST(req: Request) {
     );
   }
 
+  const limited = await limit(req, "extract-paper");
+  if (limited) return limited;
+
   const system = `You convert university exam papers (mostly GTU, Gujarat Technological University) into structured JSON.
 Extract EVERY question exactly as written (fix only obvious spacing glitches). If a part holds several numbered mini-questions, emit each as its own item (parts a1, a2...) and split the marks.
 Mark OR alternatives with is_or=true and keep the same q number. Read the session (Summer/Winter) and year from the header; if only a date is printed, months Mar-Jul = Summer, Oct-Feb = Winter.`;
@@ -67,8 +77,11 @@ Mark OR alternatives with is_or=true and keep the same q number. Read the sessio
       schema: SCHEMA,
       maxTokens: 16000,
       temperature: 0,
+      timeoutMs: 55_000,
     });
-    return Response.json({ file: file.name, ...JSON.parse(content) });
+    const paper = JSON.parse(content) as object;
+    await cacheSet(key, paper, 30 * 86_400);
+    return Response.json({ file: file.name, ...paper });
   } catch (e) {
     console.error("extract-paper failed", e);
     return Response.json({ error: `The AI model could not read ${file.name}. Please try again.` }, { status: 502 });

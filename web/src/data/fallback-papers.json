@@ -1,0 +1,1520 @@
+{
+ "3150710": {
+  "likely": [
+   {
+    "q": 1,
+    "part": "a",
+    "is_or": false,
+    "text": "Define protocol layering. List the major layers of the OSI reference model in the correct order.",
+    "marks": 3,
+    "unit_id": "U1",
+    "topic": "Protocol layers: OSI & TCP/IP",
+    "why": "OSI layering is a perennial 3-mark opener; high likelihood topic."
+   },
+   {
+    "q": 1,
+    "part": "b",
+    "is_or": false,
+    "text": "Differentiate between the OSI reference model and the TCP/IP model (any four points).",
+    "marks": 4,
+    "unit_id": "U1",
+    "topic": "Protocol layers: OSI & TCP/IP",
+    "why": "Frequently asked comparison; classic 4-mark differentiate question."
+   },
+   {
+    "q": 1,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain the working of DNS (Domain Name System) with a neat diagram. Describe recursive and iterative DNS query resolution with suitable examples.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "DNS",
+    "why": "DNS appears in 5 of last 5 papers; 7-mark explain-with-diagram is the standard format."
+   },
+   {
+    "q": 2,
+    "part": "a",
+    "is_or": false,
+    "text": "Define multiplexing and demultiplexing at the transport layer. What is the role of port numbers in this process?",
+    "marks": 3,
+    "unit_id": "U3",
+    "topic": "Multiplexing & demultiplexing",
+    "why": "Asked in 5 of last 5 papers as a short definition question."
+   },
+   {
+    "q": 2,
+    "part": "b",
+    "is_or": false,
+    "text": "Compare Pure ALOHA and Slotted ALOHA. Derive the expression for maximum throughput of slotted ALOHA.",
+    "marks": 4,
+    "unit_id": "U5",
+    "topic": "Multiple access: ALOHA, slotted ALOHA",
+    "why": "ALOHAs appear in every recent paper; comparison plus small derivation fits 4 marks."
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain the TCP connection establishment and connection termination procedures with neat diagrams of the three-way handshake and four-segment termination. Also draw and label the TCP segment header format.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "TCP segment structure & connection management",
+    "why": "TCP connection management + segment header is a top recurring 7-mark question."
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain the working of DNS as a distributed, hierarchical database. Describe resource records and the DNS message format with a suitable example.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "DNS",
+    "why": "OR option tests DNS from a different angle (records/message format) than the main question."
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": false,
+    "text": "List different types of delays experienced by a packet in a network. Write the formula for total nodal delay.",
+    "marks": 3,
+    "unit_id": "U1",
+    "topic": "Delays, loss & throughput",
+    "why": "Short list-type question on delays; appears in most recent papers."
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": false,
+    "text": "An IP datagram of size 1500 bytes (including 20-byte header) is to be transmitted over a link with MTU 620 bytes. Show the fragmentation details: lengths, offsets, and MF flags of each fragment.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "IPv4 addressing, subnetting & fragmentation",
+    "why": "Small numerical on fragmentation is a standard 4-mark item in this high-likelihood topic."
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain the Distance Vector routing algorithm with a step-by-step example. How does the count-to-infinity problem arise? Discuss the solutions based on split horizon and poisoned reverse.",
+    "marks": 7,
+    "unit_id": "U4",
+    "topic": "Distance-vector routing & count-to-infinity",
+    "why": "Distance-vector with count-to-infinity is one of the most repeated 7-mark questions."
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": true,
+    "text": "Define unicast, multicast and broadcast with one example of each.",
+    "marks": 3,
+    "unit_id": "U4",
+    "topic": "Broadcast & multicast routing",
+    "why": "OR replaces delays topic with multicast definitions; recently asked 3-marker."
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": true,
+    "text": "Compare virtual circuit networks and datagram networks with respect to path setup, packet forwarding, and failure handling.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "Virtual circuit vs datagram networks",
+    "why": "Standard comparison question, recently asked, distinct from the main 3b topic."
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": true,
+    "text": "Describe the Link State routing algorithm in detail. Explain how each router builds its routing table using Dijkstra's shortest path algorithm with a suitable example network.",
+    "marks": 7,
+    "unit_id": "U4",
+    "topic": "Link-state routing",
+    "why": "Link-state routing is the natural OR counterpart to distance-vector; frequently asked as 7 marks."
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": false,
+    "text": "Define checksum. How is the Internet checksum computed at the sender and verified at the receiver?",
+    "marks": 3,
+    "unit_id": "U5",
+    "topic": "Error detection & correction: parity, CRC, checksum",
+    "why": "Error detection is in 12/12 papers; checksum definition is a common 3-marker."
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": false,
+    "text": "Given the data word 1010101 and the generator polynomial x^3+x^2+1, compute the CRC codeword using binary division. Show all steps.",
+    "marks": 4,
+    "unit_id": "U5",
+    "topic": "Error detection & correction: parity, CRC, checksum",
+    "why": "CRC numerical is the most common 4-mark computation in this topic."
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain TCP congestion control in detail. Describe slow start, congestion avoidance, fast retransmit and fast recovery with the TCP congestion window (cwnd) growth diagram.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "Congestion control",
+    "why": "Congestion control appears in 4 of last 5 papers as a full 7-mark question."
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": true,
+    "text": "What is Hamming code? State the positions where parity bits are placed in a Hamming code.",
+    "marks": 3,
+    "unit_id": "U5",
+    "topic": "Error detection & correction: parity, CRC, checksum",
+    "why": "OR 3-marker on Hamming code placement; keeps topic variety within limits (2 items from this topic total)."
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": true,
+    "text": "A sender uses even parity for a 7-bit ASCII character. Explain how a single-bit error is detected at the receiver. Can two-bit errors be detected? Justify.",
+    "marks": 4,
+    "unit_id": "U5",
+    "topic": "Error detection & correction: parity, CRC, checksum",
+    "why": "Parity check explanation, complements the OR 3-marker on Hamming code."
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain the CSMA/CD protocol in detail. Describe the binary exponential backoff algorithm and explain how collisions are detected and resolved in Ethernet.",
+    "marks": 7,
+    "unit_id": "U5",
+    "topic": "CSMA, CSMA/CD",
+    "why": "CSMA/CD was asked as 7 marks in the most recent paper; strong OR candidate."
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": false,
+    "text": "List the steps of a non-persistent HTTP connection for downloading a web page containing one image. How many round-trip times are required?",
+    "marks": 3,
+    "unit_id": "U2",
+    "topic": "HTTP & Web, cookies, caching",
+    "why": "HTTP basics as short 3-mark; topic asked in 4 of last 5 papers."
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": false,
+    "text": "Explain the basic TCP socket system calls used by a client and a server (socket, bind, listen, accept, connect). Draw the flow diagram.",
+    "marks": 4,
+    "unit_id": "U2",
+    "topic": "Socket programming",
+    "why": "Socket system calls asked in 4 of last 5 papers as a 4-mark item."
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": false,
+    "text": "A network has the IP address 192.168.10.0 with subnet mask 255.255.255.240. Determine the number of subnets, number of hosts per subnet, and list the valid subnet addresses, broadcast addresses, and host ranges for the first three subnets.",
+    "marks": 7,
+    "unit_id": "U4",
+    "topic": "IPv4 addressing, subnetting & fragmentation",
+    "why": "Subnetting numerical is a high-frequency 7-mark question; only second item from U4-IPv4 topic (within limit)."
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": true,
+    "text": "Define topology. List different network topologies used in computer networks.",
+    "marks": 3,
+    "unit_id": "U1",
+    "topic": "Topologies & network types",
+    "why": "Topologies is trending (4 of last 5); simple list-type 3-marker."
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": true,
+    "text": "Compare TCP and UDP with respect to connection orientation, reliability, ordering, and header size. State two applications best suited for each protocol.",
+    "marks": 4,
+    "unit_id": "U3",
+    "topic": "UDP",
+    "why": "TCP vs UDP comparison is the most common UDP question; distinct from main 5b socket topic."
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain the HTTP request message and HTTP response message formats in detail with examples. Also explain how web cookies and web caching (proxy servers) work.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "HTTP & Web, cookies, caching",
+    "why": "HTTP message formats is a repeated 7-mark question and the natural OR counterpart to subnetting."
+   }
+  ],
+  "coverage": [
+   {
+    "q": 1,
+    "part": "a",
+    "is_or": false,
+    "text": "Define protocol and list the key elements of a protocol.",
+    "marks": 3,
+    "unit_id": "U1",
+    "topic": "Protocol layers: OSI & TCP/IP",
+    "why": "High-frequency topic; a short definition question is a common opener in GTU papers."
+   },
+   {
+    "q": 1,
+    "part": "b",
+    "is_or": false,
+    "text": "Differentiate nodal processing delay, queuing delay, transmission delay and propagation delay.",
+    "marks": 4,
+    "unit_id": "U1",
+    "topic": "Delays, loss & throughput",
+    "why": "Asked 4 of last 5 papers as a differentiate question; very likely to recur in some form."
+   },
+   {
+    "q": 1,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain the OSI reference model in detail with a neat diagram. State the function of each layer and compare it with the TCP/IP model.",
+    "marks": 7,
+    "unit_id": "U1",
+    "topic": "Protocol layers: OSI & TCP/IP",
+    "why": "Core Unit-1 question appearing in nearly every paper; natural 7-mark detail question."
+   },
+   {
+    "q": 2,
+    "part": "a",
+    "is_or": false,
+    "text": "What is a domain name? List the types of DNS records.",
+    "marks": 3,
+    "unit_id": "U2",
+    "topic": "DNS",
+    "why": "DNS is asked in 11/12 papers; a short 3-mark definitional item is a standard pattern."
+   },
+   {
+    "q": 2,
+    "part": "b",
+    "is_or": false,
+    "text": "Compare persistent and non-persistent HTTP with suitable examples.",
+    "marks": 4,
+    "unit_id": "U2",
+    "topic": "HTTP & Web, cookies, caching",
+    "why": "Frequently repeated 4-mark comparison; high likelihood of recurrence."
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain the working of DNS with a neat diagram. Describe recursive and iterative query resolution and the services provided by DNS.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "DNS",
+    "why": "DNS is 5 of last 5 with ~5.6 marks/paper; a full working explanation is the most probable 7-mark form."
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain the format of HTTP request and HTTP response messages with examples. Also explain the role of cookies in HTTP.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "HTTP & Web, cookies, caching",
+    "why": "Strong alternate for the OR slot; HTTP message format is a recurring 7-mark question."
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": false,
+    "text": "List the applications of UDP.",
+    "marks": 3,
+    "unit_id": "U3",
+    "topic": "UDP",
+    "why": "UDP appears in 9/12 papers; a short list question fits the 3-mark pattern."
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": false,
+    "text": "Explain the TCP segment structure with the help of a neat diagram.",
+    "marks": 4,
+    "unit_id": "U3",
+    "topic": "TCP segment structure & connection management",
+    "why": "Asked in last paper (W2026) as 4-mark; header structure questions recur consistently."
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain how TCP handles flow control and congestion control. Describe slow start, congestion avoidance and fast retransmit/fast recovery with diagrams.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "Congestion control",
+    "why": "Congestion control is 68 likelihood and 4 of last 5; the classic 7-mark detail question."
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": true,
+    "text": "Differentiate between TCP and UDP.",
+    "marks": 3,
+    "unit_id": "U3",
+    "topic": "UDP",
+    "why": "Classic short comparison; good OR alternative testing a different angle on transport layer."
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": true,
+    "text": "Explain the basics of socket programming. Differentiate between TCP and UDP sockets.",
+    "marks": 4,
+    "unit_id": "U3",
+    "topic": "Socket programming",
+    "why": "Socket programming asked 4 of last 5; natural OR alternative to segment structure."
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain connection establishment and connection termination in TCP with suitable diagrams. Describe the three-way handshake and TCP states involved.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "TCP segment structure & connection management",
+    "why": "Connection management is a 5-of-last-5 topic and a standard OR option to congestion control."
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": false,
+    "text": "What is hop count? Explain its role in routing.",
+    "marks": 3,
+    "unit_id": "U4",
+    "topic": "Distance-vector routing & count-to-infinity",
+    "why": "Recently asked (S2026) as 3-mark; simple definition item fits the slot."
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": false,
+    "text": "What is an IP datagram? Explain the basic structure of an IPv4 header.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "IPv4 addressing, subnetting & fragmentation",
+    "why": "IPv4 header/datagram is a recurring 4-mark item; topic has 67 likelihood."
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain the Distance Vector routing algorithm in detail. How does the count-to-infinity problem occur and how is it solved using split horizon and poison reverse?",
+    "marks": 7,
+    "unit_id": "U4",
+    "topic": "Distance-vector routing & count-to-infinity",
+    "why": "68 likelihood, 11/12 papers; the count-to-infinity angle is the most probable 7-mark form."
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": true,
+    "text": "Define subnetting and subnet mask with an example.",
+    "marks": 3,
+    "unit_id": "U4",
+    "topic": "IPv4 addressing, subnetting & fragmentation",
+    "why": "Subnetting definitions are a frequent short question; good OR alternative."
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": true,
+    "text": "An organization is assigned the address 192.168.10.0/24. It needs 4 subnets. Find the subnet mask, number of hosts per subnet, and the address ranges of each subnet.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "IPv4 addressing, subnetting & fragmentation",
+    "why": "Small subnetting numerical is a classic 4-mark GTU item; tests different skill than theory."
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": true,
+    "text": "Describe the Link State routing algorithm in detail. How is a routing table built using Dijkstra's shortest path algorithm? Explain with an example and figure.",
+    "marks": 7,
+    "unit_id": "U4",
+    "topic": "Link-state routing",
+    "why": "Link-state is a strong OR alternative; asked as 7-mark in W2025 and S2025."
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": false,
+    "text": "What is Slotted ALOHA? How does it differ from Pure ALOHA?",
+    "marks": 3,
+    "unit_id": "U5",
+    "topic": "Multiple access: ALOHA, slotted ALOHA",
+    "why": "Recently asked (S2026) 4-mark; a 3-mark version is a likely recurrence."
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": false,
+    "text": "Given the data word 1010101 and generator polynomial x³+x²+1, compute the CRC codeword at the sender and show how errors are detected at the receiver.",
+    "marks": 4,
+    "unit_id": "U5",
+    "topic": "Error detection & correction: parity, CRC, checksum",
+    "why": "CRC numerical is a staple 4-mark item; error detection is the highest-likelihood topic (73)."
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain different media access control protocols in detail. Discuss Random access (ALOHA, CSMA), Controlled access (polling, token passing) and Channelization (FDMA, TDMA, CDMA) techniques with examples.",
+    "marks": 7,
+    "unit_id": "U5",
+    "topic": "Multiple access: ALOHA, slotted ALOHA",
+    "why": "MAC protocols survey is a repeated 7-mark question; 67 likelihood, 5 of last 5."
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": true,
+    "text": "Define error detection and error correction. Give one example technique of each.",
+    "marks": 3,
+    "unit_id": "U5",
+    "topic": "Error detection & correction: parity, CRC, checksum",
+    "why": "Basic definitions are a common 3-mark opener for Unit 5; good OR alternative."
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": true,
+    "text": "Explain CSMA/CD protocol with a neat diagram. How is a collision detected and handled?",
+    "marks": 4,
+    "unit_id": "U5",
+    "topic": "CSMA, CSMA/CD",
+    "why": "CSMA/CD asked in S2026 as 7-mark; a 4-mark version is a plausible OR item."
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain error detection and correction techniques in data link control. Discuss Parity Check, Checksum, and Hamming Code with their working principles and examples.",
+    "marks": 7,
+    "unit_id": "U5",
+    "topic": "Error detection & correction: parity, CRC, checksum",
+    "why": "73 likelihood, asked in all 12 papers; the multi-technique 7-mark form is the most frequent pattern."
+   }
+  ]
+ },
+ "3160707": {
+  "likely": [
+   {
+    "q": 1,
+    "part": "a",
+    "is_or": false,
+    "text": "What is Hibernate? List any three benefits of using Hibernate over plain JDBC.",
+    "marks": 3,
+    "unit_id": "U6",
+    "topic": "Hibernate architecture & advantages over JDBC",
+    "why": "Asked in all 11 papers; classic 3m opener"
+   },
+   {
+    "q": 1,
+    "part": "b",
+    "is_or": false,
+    "text": "Differentiate Statement and PreparedStatement interfaces with a short code snippet showing the use of PreparedStatement.",
+    "marks": 4,
+    "unit_id": "U2",
+    "topic": "PreparedStatement",
+    "why": "9/11 papers, high-frequency 3-4m item"
+   },
+   {
+    "q": 1,
+    "part": "c",
+    "is_or": false,
+    "text": "What is session tracking? Explain the various session tracking techniques used in servlets with their advantages and limitations.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "Session management & cookies",
+    "why": "Appeared 5 of last 5 papers as 7m theory"
+   },
+   {
+    "q": 2,
+    "part": "a",
+    "is_or": false,
+    "text": "List the directive tags of JSP and state the purpose of each.",
+    "marks": 3,
+    "unit_id": "U4",
+    "topic": "Directives, scripting elements & implicit objects",
+    "why": "Repeated 3m question, 5/5 recent papers"
+   },
+   {
+    "q": 2,
+    "part": "b",
+    "is_or": false,
+    "text": "What is ORM? Briefly explain the components of the hibernate.cfg.xml configuration file.",
+    "marks": 4,
+    "unit_id": "U6",
+    "topic": "Configuration & mapping (O/R mapping)",
+    "why": "11/11 papers on ORM/configuration"
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": false,
+    "text": "Write a Java program using TCP sockets in which the client sends a string to the server; the server counts the number of vowels in the message and sends the count back to the client.",
+    "marks": 7,
+    "unit_id": "U1",
+    "topic": "TCP sockets (Socket, ServerSocket)",
+    "why": "Socket program asked in 3 of last 5 papers as 7m"
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain the JSF request processing life cycle with a neat diagram.",
+    "marks": 7,
+    "unit_id": "U5",
+    "topic": "JSF architecture & lifecycle",
+    "why": "58-likelihood topic, frequent 7m OR alternative"
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": false,
+    "text": "How does the GET method differ from the POST method?",
+    "marks": 3,
+    "unit_id": "U3",
+    "topic": "Request & response handling (GET/POST)",
+    "why": "Frequent 3m comparison, asked in 8/11 papers"
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": false,
+    "text": "Explain any four JSTL core tags with examples.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "JSTL core & SQL tags",
+    "why": "56-likelihood, commonly a 4m list question"
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": false,
+    "text": "What is a servlet filter? Explain the configuration of a filter using the deployment descriptor (web.xml) and list its applications.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "Filters & FilterConfig",
+    "why": "10/11 papers; due for a 7m treatment after 3-4m items"
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": true,
+    "text": "What is a JavaBean? List its properties/conventions.",
+    "marks": 3,
+    "unit_id": "U4",
+    "topic": "JavaBeans in JSP",
+    "why": "39-likelihood; fresh 3m phrasing"
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": true,
+    "text": "Differentiate ServletConfig and ServletContext interfaces.",
+    "marks": 4,
+    "unit_id": "U3",
+    "topic": "ServletConfig & ServletContext",
+    "why": "51-likelihood, standard 3-4m comparison"
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": true,
+    "text": "What is JDBC driver? Explain its role and compare the four types of JDBC drivers with their advantages and disadvantages.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "JDBC architecture & driver types",
+    "why": "48-likelihood; recurring 7m driver-types question"
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": false,
+    "text": "What is the difference between the include directive and the <jsp:include> action tag?",
+    "marks": 3,
+    "unit_id": "U4",
+    "topic": "JSP action tags",
+    "why": "Repeated 3m, 5/5 recent papers"
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": false,
+    "text": "What is Dependency Injection? Explain the role of the IoC container in the Spring framework.",
+    "marks": 4,
+    "unit_id": "U7",
+    "topic": "Dependency injection & IoC",
+    "why": "8/11 papers, mostly 4m"
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": false,
+    "text": "Discuss the various stages of the JSP life cycle in detail.",
+    "marks": 7,
+    "unit_id": "U4",
+    "topic": "JSP lifecycle & architecture",
+    "why": "44-likelihood, asked 4 of last 5 papers"
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": true,
+    "text": "What is RequestDispatcher? State the difference between its forward() and include() methods.",
+    "marks": 3,
+    "unit_id": "U3",
+    "topic": "RequestDispatcher & redirect",
+    "why": "40-likelihood, frequent 3m"
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": true,
+    "text": "Explain the use of different JSP action tags.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "JSP action tags",
+    "why": "53-likelihood, standard 4m"
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": true,
+    "text": "What are the advantages of Spring MVC? Explain the request flow of the Spring Web MVC framework with a diagram.",
+    "marks": 7,
+    "unit_id": "U7",
+    "topic": "Spring MVC",
+    "why": "53-likelihood, recurring 7m flow question"
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": false,
+    "text": "What is JSF? List and explain its key features.",
+    "marks": 3,
+    "unit_id": "U5",
+    "topic": "JSF architecture & lifecycle",
+    "why": "58-likelihood, exact-style 3m from W2026"
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": false,
+    "text": "Explain any four implicit objects of JSP.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "Directives, scripting elements & implicit objects",
+    "why": "69-likelihood, standard 4m"
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": false,
+    "text": "Discuss the architecture of Hibernate and explain how it overcomes the limitations of JDBC.",
+    "marks": 7,
+    "unit_id": "U6",
+    "topic": "Hibernate architecture & advantages over JDBC",
+    "why": "Highest-likelihood topic (11/11); 7m architecture question due"
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": true,
+    "text": "What is session management in servlets? How are cookies used to manage a session?",
+    "marks": 3,
+    "unit_id": "U3",
+    "topic": "Session management & cookies",
+    "why": "71-likelihood topic, alternate 3m phrasing"
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": true,
+    "text": "Write a servlet that reads employee details submitted from an HTML page and updates the record in the database.",
+    "marks": 4,
+    "unit_id": "U3",
+    "topic": "Request & response handling (GET/POST)",
+    "why": "54-likelihood, form-to-database servlet frequently asked"
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": true,
+    "text": "Write a servlet application that demonstrates the use of cookies for session management, and explain the relevant methods of the Cookie class.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "Session management & cookies",
+    "why": "71-likelihood, W2026-style 7m program question"
+   }
+  ],
+  "coverage": [
+   {
+    "q": 1,
+    "part": "a",
+    "is_or": false,
+    "text": "What are the components of a URL? Explain the use of the URLConnection class with a small example.",
+    "marks": 3,
+    "unit_id": "U1",
+    "topic": "URL & URLConnection",
+    "why": "High recent frequency (3 of last 5); fresh angle via URLConnection."
+   },
+   {
+    "q": 1,
+    "part": "b",
+    "is_or": false,
+    "text": "Differentiate between Statement and PreparedStatement in JDBC. Why is PreparedStatement preferred for repeated queries?",
+    "marks": 4,
+    "unit_id": "U2",
+    "topic": "PreparedStatement",
+    "why": "Likelihood 51; light rephrase of repeated past question."
+   },
+   {
+    "q": 1,
+    "part": "c",
+    "is_or": false,
+    "text": "Write a Java TCP client-server program in which the client sends a sentence and the server reverses the words of the sentence and sends the result back to the client.",
+    "marks": 7,
+    "unit_id": "U1",
+    "topic": "TCP sockets (Socket, ServerSocket)",
+    "why": "Likelihood 65; fresh variant of the classic string-manipulation socket program."
+   },
+   {
+    "q": 2,
+    "part": "a",
+    "is_or": false,
+    "text": "List the different types of JDBC drivers. State one advantage of Type-4 driver.",
+    "marks": 3,
+    "unit_id": "U2",
+    "topic": "JDBC architecture & driver types",
+    "why": "Likelihood 48, asked 4 of last 5."
+   },
+   {
+    "q": 2,
+    "part": "b",
+    "is_or": false,
+    "text": "How does the GET method differ from the POST method in servlet request handling? Which one should be used for sending form passwords and why?",
+    "marks": 4,
+    "unit_id": "U3",
+    "topic": "Request & response handling (GET/POST)",
+    "why": "Likelihood 54; light rephrase of a frequently repeated question."
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": false,
+    "text": "What is ORM? Explain the object/relational mapping approach of Hibernate and draw/describe its core architecture (SessionFactory, Session, Transaction, Configuration).",
+    "marks": 7,
+    "unit_id": "U6",
+    "topic": "Hibernate architecture & advantages over JDBC",
+    "why": "Highest likelihood (75); combines ORM + architecture, both heavily repeated."
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": true,
+    "text": "Write a Java program using JDBC to insert a student record (roll no, name, city) into a database using PreparedStatement, taking input from the user.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "PreparedStatement",
+    "why": "OR replaces Hibernate topic; PreparedStatement program is a classic high-yield question."
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": false,
+    "text": "What is session tracking? List the session tracking techniques used in servlets.",
+    "marks": 3,
+    "unit_id": "U3",
+    "topic": "Session management & cookies",
+    "why": "Likelihood 71, asked in 5 of last 5."
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": false,
+    "text": "Differentiate ServletConfig and ServletContext interfaces with respect to scope and purpose.",
+    "marks": 4,
+    "unit_id": "U3",
+    "topic": "ServletConfig & ServletContext",
+    "why": "Likelihood 51; standard GTU differentiate-type 4m question."
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": false,
+    "text": "Write a servlet application that demonstrates session management using cookies: store the user's name and visit count in a cookie and display them on the next visit.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "Session management & cookies",
+    "why": "Likelihood 71; cookie program is the most repeated 7m pattern in U3."
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": true,
+    "text": "What is HQL? How does it differ from SQL?",
+    "marks": 3,
+    "unit_id": "U6",
+    "topic": "HQL",
+    "why": "OR replaces cookies; HQL at 23 is an under-used but recurring short question."
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": true,
+    "text": "Briefly explain the components of the hibernate.cfg.xml configuration file.",
+    "marks": 4,
+    "unit_id": "U6",
+    "topic": "Configuration & mapping (O/R mapping)",
+    "why": "Likelihood 57, asked in all 11 papers."
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": true,
+    "text": "What is a CallableStatement in JDBC? Explain with a code example how a stored procedure having IN and OUT parameters is called.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "CallableStatement",
+    "why": "OR replaces cookie program; CallableStatement is a recurring 4-7m topic not yet covered."
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": false,
+    "text": "List the directive tags of JSP and state the purpose of each.",
+    "marks": 3,
+    "unit_id": "U4",
+    "topic": "Directives, scripting elements & implicit objects",
+    "why": "Likelihood 69, asked 5 of last 5."
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": false,
+    "text": "Explain any four JSTL core tags with syntax and a small example of each.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "JSTL core & SQL tags",
+    "why": "Likelihood 56, asked 3 of last 5."
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain the JSF request processing lifecycle with a neat diagram, describing each of the six phases.",
+    "marks": 7,
+    "unit_id": "U5",
+    "topic": "JSF architecture & lifecycle",
+    "why": "Likelihood 58; lifecycle is the most repeated 7m of Unit 5."
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": true,
+    "text": "What is the difference between the include directive and the <jsp:include> action tag?",
+    "marks": 3,
+    "unit_id": "U4",
+    "topic": "JSP action tags",
+    "why": "OR replaces directives; action tags at 53 with 5 of last 5 frequency."
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": true,
+    "text": "Explain the use of <jsp:useBean>, <jsp:setProperty> and <jsp:getProperty> action tags with an example.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "JSP action tags",
+    "why": "Complements the OR 3m within a different facet of action tags."
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": true,
+    "text": "What are the advantages of Spring MVC? Explain the flow (DispatcherServlet, HandlerMapping, Controller, ViewResolver) of Spring Web MVC with a diagram.",
+    "marks": 7,
+    "unit_id": "U7",
+    "topic": "Spring MVC",
+    "why": "OR replaces JSF lifecycle; Spring MVC at 53 is a standard 7m pattern."
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": false,
+    "text": "What is Hibernate? State any three benefits of using Hibernate over JDBC.",
+    "marks": 3,
+    "unit_id": "U6",
+    "topic": "Hibernate architecture & advantages over JDBC",
+    "why": "Likelihood 75; short version of the most repeated U6 question."
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": false,
+    "text": "What is Dependency Injection? Explain the role of the IoC container in the Spring framework.",
+    "marks": 4,
+    "unit_id": "U7",
+    "topic": "Dependency injection & IoC",
+    "why": "Likelihood 39, asked 3 of last 5."
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": false,
+    "text": "Write a servlet code which reads employee details (id, name, salary) from an HTML form and inserts/updates them in a database using JDBC.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "Request & response handling (GET/POST)",
+    "why": "Likelihood 54; the servlet+DB program is a repeated W2026-style 7m."
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": true,
+    "text": "What is JSF? List and explain its main features.",
+    "marks": 3,
+    "unit_id": "U5",
+    "topic": "JSF architecture & lifecycle",
+    "why": "OR replaces Hibernate short; JSF features is a repeated 3m."
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": true,
+    "text": "List the JSF validation tags and explain any two of them in detail.",
+    "marks": 4,
+    "unit_id": "U5",
+    "topic": "Validators & converters",
+    "why": "Likelihood 37, asked 3 of last 5."
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain the architecture of the Spring framework, describing its core container and the main modules (AOP, DAO/ORM, Web MVC).",
+    "marks": 7,
+    "unit_id": "U7",
+    "topic": "Spring architecture & modules",
+    "why": "OR replaces servlet-DB program; Spring architecture asked in S2026, keeps U7 coverage distinct from Q4 OR."
+   }
+  ]
+ },
+ "3160715": {
+  "likely": [
+   {
+    "q": 1,
+    "part": "a",
+    "is_or": false,
+    "text": "Define system software. List and briefly explain its different levels of abstraction.",
+    "marks": 3,
+    "unit_id": "U1",
+    "topic": "System vs application software",
+    "why": "High-frequency short question; appeared in 9 of 10 past papers."
+   },
+   {
+    "q": 1,
+    "part": "b",
+    "is_or": false,
+    "text": "Differentiate between system software and application software with suitable examples.",
+    "marks": 4,
+    "unit_id": "U1",
+    "topic": "System vs application software",
+    "why": "Standard GTU differentiate-type question, regularly asked."
+   },
+   {
+    "q": 1,
+    "part": "c",
+    "is_or": false,
+    "text": "Describe the data structures used for language processing, including search and allocation data structures, with suitable examples.",
+    "marks": 7,
+    "unit_id": "U1",
+    "topic": "Language processors & processing activities",
+    "why": "7-mark favourite from U1, repeated in 5 of last 5 papers."
+   },
+   {
+    "q": 2,
+    "part": "a",
+    "is_or": false,
+    "text": "What is parsing? List and briefly describe its types.",
+    "marks": 3,
+    "unit_id": "U5",
+    "topic": "Top-down parsing: recursive descent, LL(1)",
+    "why": "Frequently repeated 3-mark definition question."
+   },
+   {
+    "q": 2,
+    "part": "b",
+    "is_or": false,
+    "text": "Explain the elements of an assembly language statement with an example.",
+    "marks": 4,
+    "unit_id": "U2",
+    "topic": "Elements of assembly language",
+    "why": "Core U2 topic asked in all 10 past papers."
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain the design of a two-pass assembler with a suitable flowchart. Describe the functions of Pass-I and Pass-II.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+    "why": "High-weightage 7-mark question; appeared in 5 of last 5 papers."
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": true,
+    "text": "Describe the algorithm of a single-pass assembler with a flowchart. State how forward references are handled in it.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "Single-pass assembler & forward references",
+    "why": "OR alternative on a related but distinct assembler topic."
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": false,
+    "text": "Define a macro. Differentiate between macro definition and macro call.",
+    "marks": 3,
+    "unit_id": "U3",
+    "topic": "Macro definition & call, expansion",
+    "why": "Basic 3-mark question from a 9/10-frequency topic."
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": false,
+    "text": "Explain macro expansion with a suitable example.",
+    "marks": 4,
+    "unit_id": "U3",
+    "topic": "Macro definition & call, expansion",
+    "why": "Frequently repeated 4-mark question from top U3 topic."
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain top-down parsing with an example. Discuss recursive descent parsing and its limitations.",
+    "marks": 7,
+    "unit_id": "U5",
+    "topic": "Top-down parsing: recursive descent, LL(1)",
+    "why": "Top U5 topic; asked in 5 of last 5 papers."
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": true,
+    "text": "What is dynamic linking? How does it differ from static linking?",
+    "marks": 3,
+    "unit_id": "U4",
+    "topic": "Dynamic linking & overlays",
+    "why": "OR alternative testing a different U4 topic."
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": true,
+    "text": "Explain self-relocating programs with an example.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "Relocation & linking concepts",
+    "why": "Repeated 4-mark question from high-likelihood U4 topic."
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain the concept of relocation and linking in a language processing system. How is relocation performed by a linker?",
+    "marks": 7,
+    "unit_id": "U4",
+    "topic": "Relocation & linking concepts",
+    "why": "Core U4 7-mark question, asked in all 10 past papers."
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": false,
+    "text": "What are advanced macro facilities? List and briefly explain any three.",
+    "marks": 3,
+    "unit_id": "U3",
+    "topic": "Nested macros & advanced macro facilities",
+    "why": "3-mark list question from 9/10-frequency topic."
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": false,
+    "text": "Explain the basic tasks and functions of a macro processor.",
+    "marks": 4,
+    "unit_id": "U3",
+    "topic": "Macro processor design & data structures",
+    "why": "Moderate-frequency 4-mark question; distinct from part (a) topic."
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": false,
+    "text": "Describe nested macro calls with a suitable example and discuss the design issues of macro processors.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "Nested macros & advanced macro facilities",
+    "why": "7-mark question repeated in 4 of last 5 papers."
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": true,
+    "text": "Define: Parse tree, Syntax tree and DAG with reference to compilers.",
+    "marks": 3,
+    "unit_id": "U6",
+    "topic": "Intermediate code: three-address code, quadruples, triples",
+    "why": "OR alternative from U6, recently asked 3-mark item."
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": true,
+    "text": "Explain the difference between a pure interpreter and an impure interpreter.",
+    "marks": 4,
+    "unit_id": "U7",
+    "topic": "Interpreters vs compilers",
+    "why": "OR alternative from U7, asked in 4 of last 5 papers."
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": true,
+    "text": "Demonstrate the use of quadruples and triples representation of intermediate code in a compiler with a suitable example.",
+    "marks": 7,
+    "unit_id": "U6",
+    "topic": "Intermediate code: three-address code, quadruples, triples",
+    "why": "OR 7-mark from U6; appeared in W2025."
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": false,
+    "text": "List the types of assemblers and briefly describe each.",
+    "marks": 3,
+    "unit_id": "U2",
+    "topic": "Elements of assembly language",
+    "why": "Repeated 3-mark question from the most consistent U2 topic."
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": false,
+    "text": "Compare absolute loaders and relocating loaders.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "Loader types: absolute, relocating, direct linking",
+    "why": "Differentiate-type question from 9/10-frequency loader topic."
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": false,
+    "text": "What is code optimization? Discuss any five code optimization techniques used in compilers with examples.",
+    "marks": 7,
+    "unit_id": "U6",
+    "topic": "Code optimization techniques",
+    "why": "7-mark question from U6, asked in 3 of last 5 papers."
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": true,
+    "text": "Explain semantic gap, specification gap and execution gap.",
+    "marks": 3,
+    "unit_id": "U1",
+    "topic": "System vs application software",
+    "why": "OR alternative 3-mark from U1, appeared in S2026."
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": true,
+    "text": "Explain the basic structure of a LEX program with an example.",
+    "marks": 4,
+    "unit_id": "U1",
+    "topic": "Language processor development tools (LEX, YACC)",
+    "why": "OR alternative from LEX/YACC topic, present in 5 of last 5 papers."
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": true,
+    "text": "Describe various loading schemes including absolute loading, relocating loading and direct linking loading, with suitable examples.",
+    "marks": 7,
+    "unit_id": "U4",
+    "topic": "Loader types: absolute, relocating, direct linking",
+    "why": "OR 7-mark from loader topic; appeared in W2026."
+   }
+  ],
+  "coverage": [
+   {
+    "q": 1,
+    "part": "a",
+    "is_or": false,
+    "text": "Define system software. List and briefly describe its levels of abstraction.",
+    "marks": 3,
+    "unit_id": "U1",
+    "topic": "System vs application software",
+    "why": "Consistently asked as a 3-marker in every recent paper"
+   },
+   {
+    "q": 1,
+    "part": "b",
+    "is_or": false,
+    "text": "Explain the language processing activities of a language processor with suitable examples.",
+    "marks": 4,
+    "unit_id": "U1",
+    "topic": "Language processors & processing activities",
+    "why": "Asked in 5 of last 5 papers; core U1 topic"
+   },
+   {
+    "q": 1,
+    "part": "c",
+    "is_or": false,
+    "text": "Explain the design of a two-pass assembler with a suitable flowchart. Describe the functions performed in each pass.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "Two-pass assembler & data structures (SYMTAB, LITTAB, POOLTAB)",
+    "why": "Highest-frequency 7-mark question in U2; appeared in last 5 papers"
+   },
+   {
+    "q": 2,
+    "part": "a",
+    "is_or": false,
+    "text": "List the types of assemblers and explain any two in brief.",
+    "marks": 3,
+    "unit_id": "U2",
+    "topic": "Elements of assembly language",
+    "why": "Frequent 3-mark U2 starter; appeared in W2026"
+   },
+   {
+    "q": 2,
+    "part": "b",
+    "is_or": false,
+    "text": "Differentiate between a compiler and an interpreter.",
+    "marks": 4,
+    "unit_id": "U7",
+    "topic": "Interpreters vs compilers",
+    "why": "Classic differentiation question asked in 8/10 papers"
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": false,
+    "text": "Describe the data structures used in language processing: search data structures and allocation data structures. Explain their role in lexical and semantic analysis.",
+    "marks": 7,
+    "unit_id": "U1",
+    "topic": "Language processors & processing activities",
+    "why": "Repeated W2026 7-marker on core U1 topic"
+   },
+   {
+    "q": 2,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain the algorithm of a single-pass assembler. How does it handle forward references? Discuss its advantages and limitations compared to a two-pass assembler.",
+    "marks": 7,
+    "unit_id": "U2",
+    "topic": "Single-pass assembler & forward references",
+    "why": "High-likelihood alternate; tests different topic than replaced item"
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": false,
+    "text": "Define a macro. Differentiate between macro call and macro definition.",
+    "marks": 3,
+    "unit_id": "U3",
+    "topic": "Macro definition & call, expansion",
+    "why": "Standard 3-mark U3 opener seen repeatedly"
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": false,
+    "text": "Explain the concept of relocation in linking with a suitable example.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "Relocation & linking concepts",
+    "why": "Asked in 10/10 papers, frequently as 4-marker"
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": false,
+    "text": "Describe nested macro calls and advanced macro facilities with a suitable example. Discuss the design issues of a macro processor.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "Nested macros & advanced macro facilities",
+    "why": "W2026 7-marker; 9/10 paper frequency"
+   },
+   {
+    "q": 3,
+    "part": "a",
+    "is_or": true,
+    "text": "Define: Token, Lexeme and Pattern with examples.",
+    "marks": 3,
+    "unit_id": "U5",
+    "topic": "Lexical analysis & finite automata",
+    "why": "Alternate U5 3-marker, appeared in past papers"
+   },
+   {
+    "q": 3,
+    "part": "b",
+    "is_or": true,
+    "text": "Explain self-relocating programs with their advantages and limitations.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "Relocation & linking concepts",
+    "why": "Frequent 4-mark alternate on U4"
+   },
+   {
+    "q": 3,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain the design of a macro processor. Compare two-pass and one-pass macro processors with suitable diagrams.",
+    "marks": 7,
+    "unit_id": "U3",
+    "topic": "Macro processor design & data structures",
+    "why": "Alternate U3 7-marker; different topic than replaced item"
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": false,
+    "text": "What is parsing? List and briefly describe its types.",
+    "marks": 3,
+    "unit_id": "U5",
+    "topic": "Top-down parsing: recursive descent, LL(1)",
+    "why": "High-likelihood U5 3-marker from W2026"
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": false,
+    "text": "What is dynamic linking? Explain linking for an overlay structured program.",
+    "marks": 4,
+    "unit_id": "U4",
+    "topic": "Dynamic linking & overlays",
+    "why": "Frequent 3-4 mark U4 topic, 4 of last 5 papers"
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": false,
+    "text": "What is an interpreter? Explain pure and impure interpreters with examples. Discuss the benefits of interpretation.",
+    "marks": 7,
+    "unit_id": "U7",
+    "topic": "Interpreters vs compilers",
+    "why": "S2026 7-marker; 8/10 paper frequency"
+   },
+   {
+    "q": 4,
+    "part": "a",
+    "is_or": true,
+    "text": "Explain handle pruning with respect to bottom-up parsing.",
+    "marks": 3,
+    "unit_id": "U5",
+    "topic": "Bottom-up parsing: shift-reduce, operator precedence",
+    "why": "Alternate covering low-frequency but past-asked U5 topic"
+   },
+   {
+    "q": 4,
+    "part": "b",
+    "is_or": true,
+    "text": "List the types of errors encountered during program execution and explain how a debugger helps in their detection.",
+    "marks": 4,
+    "unit_id": "U7",
+    "topic": "Debuggers & debugging procedures",
+    "why": "Alternate U7 4-marker from S2026"
+   },
+   {
+    "q": 4,
+    "part": "c",
+    "is_or": true,
+    "text": "Explain top-down parsing in detail. Describe recursive descent parsing and LL(1) parsing with suitable examples.",
+    "marks": 7,
+    "unit_id": "U5",
+    "topic": "Top-down parsing: recursive descent, LL(1)",
+    "why": "Highest-likelihood U5 7-marker; different topic than replaced item"
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": false,
+    "text": "Define: Parse tree, Syntax tree and DAG.",
+    "marks": 3,
+    "unit_id": "U6",
+    "topic": "Intermediate code: three-address code, quadruples, triples",
+    "why": "Recent S2026 3-marker on U6"
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": false,
+    "text": "Explain the basic structure of a LEX program with an example.",
+    "marks": 4,
+    "unit_id": "U1",
+    "topic": "Language processor development tools (LEX, YACC)",
+    "why": "LEX/YACC asked in 5 of last 5 papers; 4-mark format from S2026"
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": false,
+    "text": "What is code optimization? Discuss any five code optimization techniques used in compilers with suitable examples.",
+    "marks": 7,
+    "unit_id": "U6",
+    "topic": "Code optimization techniques",
+    "why": "S2026 7-marker; strong U6 frequency"
+   },
+   {
+    "q": 5,
+    "part": "a",
+    "is_or": true,
+    "text": "Explain semantic gap, specification gap and execution gap.",
+    "marks": 3,
+    "unit_id": "U1",
+    "topic": "System vs application software",
+    "why": "Alternate U1 3-marker from S2026"
+   },
+   {
+    "q": 5,
+    "part": "b",
+    "is_or": true,
+    "text": "Write a short note on the Java Virtual Machine (JVM) with an appropriate diagram.",
+    "marks": 4,
+    "unit_id": "U7",
+    "topic": "Java language environment & JVM",
+    "why": "Alternate U7 topic, appeared in S2026"
+   },
+   {
+    "q": 5,
+    "part": "c",
+    "is_or": true,
+    "text": "Demonstrate the use of three-address code, quadruples and triples as intermediate code representations with a suitable example. Also explain the phases of a compiler with a diagram.",
+    "marks": 7,
+    "unit_id": "U6",
+    "topic": "Intermediate code: three-address code, quadruples, triples",
+    "why": "Alternate U6 7-marker combining two past patterns; different topic than replaced item"
+   }
+  ]
+ }
+}

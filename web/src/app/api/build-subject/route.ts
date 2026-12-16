@@ -1,4 +1,5 @@
 import { chat } from "@/lib/adaption";
+import { limit } from "@/lib/guard";
 import type { Paper, QType, Subject } from "@/lib/types";
 
 export const maxDuration = 180;
@@ -41,10 +42,19 @@ const SCHEMA = {
 };
 
 export async function POST(req: Request) {
-  const body = (await req.json()) as { name: string; code?: string; syllabus?: string; papers: RawPaper[] };
-  const papers = (body.papers ?? []).filter((p) => p?.questions?.length);
-  if (!body.name || !papers.length) return Response.json({ error: "Add a subject name and at least one paper" }, { status: 400 });
+  const body = (await req.json().catch(() => null)) as { name: string; code?: string; syllabus?: string; papers: RawPaper[] } | null;
+  if (!body || typeof body.name !== "string" || !Array.isArray(body.papers)) return Response.json({ error: "Bad request" }, { status: 400 });
+  body.name = body.name.slice(0, 120);
+  body.code = typeof body.code === "string" ? body.code.slice(0, 40) : "";
+  body.syllabus = typeof body.syllabus === "string" ? body.syllabus : "";
+  const papers = body.papers.filter((p) => Array.isArray(p?.questions) && p.questions.length);
+  if (!body.name.trim() || !papers.length) return Response.json({ error: "Add a subject name and at least one paper" }, { status: 400 });
   if (papers.length > 15) return Response.json({ error: "Upload at most 15 papers" }, { status: 400 });
+  if (papers.reduce((n, p) => n + p.questions.length, 0) > 600) return Response.json({ error: "Those papers have too many questions" }, { status: 400 });
+  for (const p of papers) for (const q of p.questions) q.text = String(q?.text ?? "").slice(0, 1500);
+
+  const limited = await limit(req, "build-subject");
+  if (limited) return limited;
 
   const flat = papers.flatMap((p) => p.questions.map((q) => ({ p, q })));
   const list = flat.map(({ q }, i) => `${i}. ${q.text.replace(/\s+/g, " ").slice(0, 300)}`).join("\n");
@@ -62,6 +72,7 @@ Then tag EVERY numbered question (0 to ${flat.length - 1}) with exactly one unit
       schema: SCHEMA,
       maxTokens: 24000,
       temperature: 0,
+      timeoutMs: 80_000,
     });
     const map = JSON.parse(content) as { units: Subject["units"]; tags: { i: number; unit_id: string; topic: string }[] };
 

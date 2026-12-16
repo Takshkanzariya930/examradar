@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { deleteCustom, loadCustom } from "@/lib/customStore";
 import { repeatedQuestions, topicStats, unitHeatmap } from "@/lib/scoring";
+import { backtest } from "@/lib/backtest";
 import { paperLabel, sortPapers, unitNamesOf, type CustomSubject } from "@/lib/types";
 import SubjectDashboard from "@/components/SubjectDashboard";
 
@@ -28,6 +29,7 @@ export default function MySubject() {
       heat: unitHeatmap(subject, papers),
       repeats: repeatedQuestions(subject, papers, papers.length < 5 ? 2 : 3).slice(0, 8),
       unitNames: unitNamesOf(subject),
+      backtest: backtest(subject, papers),
     };
   }, [current]);
 
@@ -91,6 +93,8 @@ export default function MySubject() {
         heat={view.heat}
         repeats={view.repeats}
         unitNames={view.unitNames}
+        backtest={view.backtest}
+        papers={papers.length}
         custom={{ subject, papers }}
       />
     </div>

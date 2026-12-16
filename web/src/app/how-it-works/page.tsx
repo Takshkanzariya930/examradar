@@ -13,19 +13,27 @@ const STEPS = [
   },
   {
     h: "3. Predict hot topics",
-    p: "Each topic's likelihood score is transparent: 45% recency (newer papers weigh more, each older paper ×0.8), 35% frequency (share of papers it appeared in), 20% marks (average marks per paper). OR choices count half.",
+    p: "Each topic's likelihood score is transparent: 65% marks (average marks it carries per paper, capped at 10), 30% frequency (share of papers it appeared in), 5% recency (newer papers weigh more, each older paper ×0.6). OR choices count half.",
   },
   {
-    h: "4. Find repeated questions",
+    h: "4. Test the predictions on real exams (backtest)",
+    p: "For every past exam, ExamRadar predicts topics using only the papers before it, then checks how many of that exam's marks its top 10 topics covered. Across 21 GTU exams in 3 subjects, the top 10 covered about 50% of the marks, against 28% for 10 random topics. The weights above were chosen this way, and cross-checked by tuning on two subjects and testing on the third, so they are not fitted to one subject.",
+  },
+  {
+    h: "5. Find repeated questions",
     p: "Questions inside the same topic are compared by keyword overlap, and near-identical questions asked in 3 or more papers are grouped together.",
   },
   {
-    h: "5. Generate practice papers",
+    h: "6. Generate practice papers",
     p: "An Adaption-hosted model writes a fresh paper in the exact GTU 70-mark structure. It is grounded in the topic statistics and real past questions as style examples, and every question carries its reason.",
   },
   {
-    h: "6. Model answers",
+    h: "7. Model answers",
     p: "Answers are sized to the marks: about 100 words for 3 marks, 150–200 for 4, and 350–450 for 7, with diagrams, code or step-by-step numericals where needed.",
+  },
+  {
+    h: "8. Test yourself, then fix your weak topics",
+    p: "Take a paper as a timed test and an AI examiner marks each answer with covered and missing points. Results build up per topic in your browser: ExamRadar shows your exam readiness (your marks on the 15 most likely topics, weighted by likelihood) and your weakest topics, and one click makes a short drill on exactly those.",
   },
 ];
 

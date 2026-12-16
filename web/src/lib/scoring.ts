@@ -15,10 +15,10 @@ export interface TopicStat {
 }
 
 const RECENT = 5;
-const DECAY = 0.8; // weight of each older paper relative to the next newer one
+const DECAY = 0.6; // weight of each older paper relative to the next newer one
 
 /** OR alternatives are optional for students, so they count half. */
-const effMarks = (q: Question) => (q.is_or ? q.marks / 2 : q.marks);
+export const effMarks = (q: Question) => (q.is_or ? q.marks / 2 : q.marks);
 
 export function labelFor(score: number): TopicStat["label"] {
   if (score >= 65) return "Very likely";
@@ -27,10 +27,14 @@ export function labelFor(score: number): TopicStat["label"] {
   return "Rare";
 }
 
-export function topicStats(subject: Subject, allPapers: Paper[]): TopicStat[] {
+/** Weights of the likelihood score. Checked with the backtest in backtest.ts. */
+export const WEIGHTS = { recency: 0.05, freq: 0.3, marks: 0.65, decay: DECAY };
+export type Weights = typeof WEIGHTS;
+
+export function topicStats(subject: Subject, allPapers: Paper[], w: Weights = WEIGHTS): TopicStat[] {
   const papers = sortPapers(allPapers);
   const n = papers.length;
-  const weights = papers.map((_, i) => DECAY ** (n - 1 - i)); // newest paper = 1
+  const weights = papers.map((_, i) => w.decay ** (n - 1 - i)); // newest paper = 1
   const weightSum = weights.reduce((a, b) => a + b, 0);
 
   const stats: TopicStat[] = [];
@@ -55,7 +59,7 @@ export function topicStats(subject: Subject, allPapers: Paper[]): TopicStat[] {
       const freq = n ? papersAsked / n : 0;
       const recency = weightSum ? weighted / weightSum : 0;
       const marksPerPaper = n ? marks / n : 0;
-      const score = Math.round(100 * (0.45 * recency + 0.35 * freq + 0.2 * Math.min(marksPerPaper / 10, 1)));
+      const score = Math.round(100 * (w.recency * recency + w.freq * freq + w.marks * Math.min(marksPerPaper / 10, 1)));
 
       const parts = [`Asked in ${papersAsked}/${n} papers`];
       if (papersAsked) {

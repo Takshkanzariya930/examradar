@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPapers, getSubject, getSubjects, paperLabel, unitNamesOf } from "@/lib/data";
 import { repeatedQuestions, topicStats, unitHeatmap } from "@/lib/scoring";
+import { backtest } from "@/lib/backtest";
 import SubjectDashboard from "@/components/SubjectDashboard";
 
 export function generateStaticParams() {
@@ -43,6 +44,8 @@ export default async function SubjectPage({ params }: PageProps<"/subject/[code]
         heat={unitHeatmap(subject, papers)}
         repeats={repeatedQuestions(subject, papers).slice(0, 8)}
         unitNames={unitNamesOf(subject)}
+        backtest={backtest(subject, papers)}
+        papers={papers.length}
       />
     </div>
   );

@@ -1,5 +1,7 @@
 import { chat } from "@/lib/adaption";
 import { getSubject } from "@/lib/data";
+import { cacheGet, cacheKey, cacheSet, limit } from "@/lib/guard";
+import { cleanMarks } from "@/lib/validate";
 
 export const maxDuration = 90;
 
@@ -10,9 +12,19 @@ const LENGTH: Record<number, string> = {
 };
 
 export async function POST(req: Request) {
-  const { code, name, question, marks } = (await req.json()) as { code: string; name?: string; question: string; marks: number };
-  const subject = getSubject(code) ?? (name ? { name, code: "" } : undefined);
+  const body = (await req.json().catch(() => null)) as { code?: string; name?: string; question?: string; marks?: number } | null;
+  const name = typeof body?.name === "string" ? body.name.slice(0, 120) : "";
+  const subject = getSubject(String(body?.code ?? "")) ?? (name ? { name, code: "" } : undefined);
+  const question = typeof body?.question === "string" ? body.question.trim().slice(0, 2000) : "";
+  const marks = cleanMarks(body?.marks);
   if (!subject || !question) return Response.json({ error: "Bad request" }, { status: 400 });
+
+  // Model answers don't depend on the student, so everyone shares them.
+  const key = cacheKey("answer", subject.code, subject.name, question, marks);
+  const cached = await cacheGet<string>(key);
+  if (cached) return Response.json({ answer: cached, cached: true });
+  const limited = await limit(req, "answer");
+  if (limited) return limited;
 
   const system = `You are a GTU topper writing a model answer for "${subject.name}"${subject.code ? ` (${subject.code})` : ""}.
 Write what earns full marks in a GTU exam for a ${marks}-mark question: ${LENGTH[marks] ?? LENGTH[4]}.
@@ -24,7 +36,9 @@ Be accurate; do not invent facts. End with one line starting "**Exam tip:**".`;
       messages: [{ role: "system", content: system }, { role: "user", content: question }],
       maxTokens: 6000,
       temperature: 0.3,
+      timeoutMs: 35_000,
     });
+    await cacheSet(key, answer);
     return Response.json({ answer });
   } catch (e) {
     console.error("answer failed", e);

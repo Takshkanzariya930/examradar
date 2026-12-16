@@ -21,11 +21,13 @@ It's the night before a GTU exam. A student has 8 years of past papers as PDFs, 
 | | Feature | What the student gets |
 |---|---|---|
 | 🎯 | **Hot topic prediction** | Every syllabus topic ranked 0–100 with a reason you can check: *"Asked in 12/12 papers · 5 of last 5 · ~5.8 marks/paper · last: W2026"* |
+| 📊 | **Proven on real exams (backtest)** | ExamRadar predicts every past exam using only the papers before it. Its top 10 topics covered **50% of the marks** across 21 GTU exams, against 28% for 10 random topics (**1.8× better**) |
 | 🗺️ | **Unit heatmap** | Marks from each unit in every paper, so you can see where the marks are |
 | 🔁 | **Repeated questions** | Near-identical questions asked in 3+ papers, grouped together: prepare these first |
 | 📝 | **Practice paper generator** | A fresh 70-mark paper in exact GTU format (Q1–Q5 with OR choices), built from the predicted topics. Every question says why it was picked |
 | 💡 | **Model answers** | Sized to the marks: about 100 words for 3 marks and about 400 for 7, with tables, code or worked steps |
 | ✍️ | **Self-test with AI marking** | Take the paper as a timed test, type your answers, and get marks for each answer, the points you covered and missed, a tip, a breakdown by unit and the topics to revise |
+| 🧭 | **Exam readiness and weak-topic drills** | Results build up per topic across tests. ExamRadar shows your readiness for the likely exam and your weakest topics, and one click makes a short drill on exactly those: predict → test → fix → re-test |
 | ➕ | **Add your own subject** | Upload past-paper PDFs for any subject. ExamRadar reads them, builds the syllabus map and gives you all of the above. Saved only in your browser |
 
 Live now: **Computer Networks (3150710), Advanced Java (3160707), System Software (3160715)**: 33 papers, 830 questions, Winter 2020 to Winter 2026.
@@ -48,7 +50,8 @@ flowchart LR
   A[GTU past paper PDFs] --> B[Adaption Forge<br/>unstructured → rows]
   A --> C[Text extraction +<br/>Adaption hosted model<br/>strict JSON schema]
   C --> D[830 questions<br/>tagged unit · topic · type]
-  D --> E[Scoring engine<br/>recency · frequency · marks]
+  D --> E[Scoring engine<br/>marks · frequency · recency]
+  E --> J[Backtest on past exams<br/>chooses the weights]
   E --> F[Next.js app on Vercel]
   F -- generate / answer / grade --> G[Adaption Chat Completions]
   D --> H[Fine-tuning dataset<br/>1,510 rows] --> I[Adaption AutoScientist<br/>Qwen3.5-4B LoRA]
@@ -59,13 +62,32 @@ flowchart LR
 3. **Predict.** The likelihood score for each topic is transparent:
 
    ```
-   score = 100 × (0.45 × recency + 0.35 × frequency + 0.20 × min(marks_per_paper / 10, 1))
-   recency   = Σ weights of papers that asked it / Σ all weights   (newest = 1, each older paper × 0.8)
+   score = 100 × (0.65 × min(marks_per_paper / 10, 1) + 0.30 × frequency + 0.05 × recency)
+   recency   = Σ weights of papers that asked it / Σ all weights   (newest = 1, each older paper × 0.6)
    frequency = papers that asked it / total papers
    OR alternatives count half, since students can skip them
    ```
-4. **Practise.** The paper generator is grounded in the topic statistics and in real past questions as style examples. It follows the exact GTU 25-item, 70-mark structure, and no topic is used more than twice.
-5. **Grade.** Each typed answer is marked against GTU marking norms by an Adaption model with structured output. The marks are clamped to the question's maximum, the verdict label is derived from the score, and instructions hidden inside an answer are ignored.
+4. **Check the predictions (backtest).** For every past exam, topics are ranked using only the older papers, and we measure how many of that exam's marks the top 10 covered (`web/src/lib/backtest.ts`, shown on every subject page).
+
+   | Subject | Exams tested | Top-10 coverage | 10 random topics |
+   |---|---|---|---|
+   | Computer Networks | 8 | 49.6% | 27.8% |
+   | Advanced Java | 7 | 45.4% | 25.6% |
+   | System Software | 6 | 57.2% | 31.3% |
+   | **All** | **21** | **50.4%** | **28.0%** |
+
+   The backtest also changed our formula. Our first weights (45% recency, 35% frequency, 20% marks) covered only 46.3%, which is *worse* than ranking by frequency alone (49.1%). In GTU papers, how often a topic comes and how many marks it carries matter far more than whether it came last time. We searched the weights on the backtest and **cross-validated by subject**: weights tuned on two subjects were tested on the third. They beat the old weights on all three held-out subjects (50.5% vs 46.9% on average), so the gain isn't fitted to one subject.
+5. **Practise.** The paper generator is grounded in the topic statistics and in real past questions as style examples. It follows the exact GTU 25-item, 70-mark structure, and no topic is used more than twice.
+6. **Grade.** Each typed answer is marked against GTU marking norms by an Adaption model with structured output. The marks are clamped to the question's maximum, the verdict label is derived from the score, and instructions hidden inside an answer are ignored.
+7. **Coach.** Each test's marks are saved per topic (average of the last 3 results). **Readiness** is your marks on the 15 most likely topics, weighted by likelihood, with untested topics counting as 0. The drill picks your weakest topics, ranked by weakness × likelihood, and tops up with likely topics you haven't tested yet. It asks one basics question and one exam-style question per topic.
+
+### Reliability and cost control
+
+- **Rate limits:** per IP per hour (for example 15 papers and 150 gradings), plus a global daily cap on AI calls (`DAILY_AI_CALL_CAP`, default 1500) so the credits can't be drained.
+- **Caching:** model answers are shared by everyone. An identical answer to the same question gets the same mark instantly and costs nothing, and the same uploaded PDF isn't extracted twice.
+- **Failover:** every model call has a time limit and falls back from `glm-5.3-flash` to `qwen3.8-27b`. If both fail, built-in subjects serve a ready-made paper with a notice, so the app never just breaks.
+- **Validation:** request bodies are size-capped and type-checked. Student-added subjects are sanitised before they reach a prompt.
+- Uses **Upstash Redis** (`KV_REST_API_URL` and `KV_REST_API_TOKEN`) when it's connected, so limits and cache are shared across serverless instances. Without it, everything falls back to memory.
 
 ### How we used Adaption
 
@@ -115,8 +137,8 @@ examradar/
 │     │     ├─ extract-paper/route.ts   # PDF → questions
 │     │     └─ build-subject/route.ts   # syllabus map + tagging
 │     ├─ components/                    # HotTopics, Heatmap, PaperGenerator, SubjectDashboard…
-│     ├─ lib/                           # scoring.ts, adaption.ts, data.ts, types.ts, customStore.ts
-│     └─ data/                          # questions.json, syllabus.json (built into the app)
+│     ├─ lib/                           # scoring.ts, backtest.ts, progress.ts, guard.ts, validate.ts, adaption.ts, data.ts…
+│     └─ data/                          # questions.json, syllabus.json, fallback-papers.json (built into the app)
 ├─ scripts/                     # Adaption data pipeline (Python)
 │  ├─ extract.py               # PDFs → tagged questions (data/questions.json)
 │  ├─ forge.py                 # Adaption Forge: upload, quote, extract, download
@@ -140,7 +162,7 @@ echo "ADAPTION_API_KEY=your_key_here" > .env.local
 npm run dev          # http://localhost:3000
 ```
 
-**Deploying to Vercel:** import the repo, set **Root Directory = `web`**, add the `ADAPTION_API_KEY` environment variable, then deploy.
+**Deploying to Vercel:** import the repo, set **Root Directory = `web`**, add the `ADAPTION_API_KEY` environment variable, then deploy. Optional: connect **Upstash Redis** (Vercel → Storage, free tier) so rate limits and the cache are shared across instances, and set `DAILY_AI_CALL_CAP`.
 
 ### Rebuild the data (optional)
 
@@ -175,7 +197,8 @@ To add a built-in subject: put its PDFs in `data/raw/<Folder>/`, add its units a
 - Retrain with a classification-only dataset and a larger base model, then serve the fine-tuned model when hosted serving becomes available
 - Handwritten answer upload (photo → vision model → grading)
 - Explanations in Hindi and Gujarati using Adaption's translate and localize
-- Study planner built around your exam date and weak topics
+- Study planner built around your exam date, readiness and weak topics
+- Optional accounts to sync progress across devices
 - More GTU branches and other universities (Mumbai University, SPPU, AKTU)
 
 ## Built during the hackathon
